@@ -31,6 +31,41 @@ export const FEN_OUTCOME_BANK = {
     ]
   },
 
+  'FB.6.1.2': {
+    code: 'FB.6.1.2',
+    unit: 'Güneş Sistemi',
+    topic: 'Güneş Sistemi Modeli',
+    title: 'Güneş sistemi ile ilgili bilimsel model oluşturabilme',
+    openEnded: [
+      {
+        styleTag: 'Model Tasarımı',
+        prompt: 'Güneş sistemi modeli tasarlarken gezegenlerin büyüklükleri ve Güneş’e olan uzaklıkları neden ölçekli olarak düşünülmelidir? Açıklayınız.',
+        sampleAnswer: 'Bilimsel modeller gerçeği doğru temsil etmelidir. Gezegenlerin çap oranları ve Güneş’e olan mesafeleri ölçeklendirilmezse, öğrenciler iç gezegenlerle gaz devleri arasındaki gerçek boyut ve uzaklık farkını yanlış kavrar.',
+        keyPoints: ['Büyüklük oranlarını doğru göstermek', 'Güneş’e olan uzaklık farkını doğru yansıtmak', 'Bilimsel kanıtlarla modeli güncelleyebilmek']
+      }
+    ],
+    fillBlank: [
+      {
+        sentence: 'Güneş sistemindeki bir olayı veya yapıyı gerçeğe uygun biçimde küçülterek gösteren temsile _____ denir.',
+        answer: 'bilimsel model',
+        wordBank: ['bilimsel model', 'gölge olayı', 'tutulma', 'yörünge düzlemi'],
+        explanation: 'Bilimsel modeller gözlemlenemeyen veya çok büyük sistemleri anlaşılır kılar.'
+      },
+      {
+        sentence: 'Güneş’e en yakın iç gezegen _____ iken en uzak dev gezegen Neptün’dür.',
+        answer: 'Merkür',
+        wordBank: ['Merkür', 'Venüs', 'Jüpiter', 'Mars'],
+        explanation: 'Güneş’e yakınlık sırasıyla ilk gezegen Merkür’dür.'
+      }
+    ],
+    matchingPairs: [
+      { left: 'Bilimsel model', right: 'Gerçeği ölçekli ve anlaşılır biçimde temsil eden yapı' },
+      { left: 'Ölçek', right: 'Gerçek boyut veya mesafenin modele oranlanma katsayısı' },
+      { left: 'Yeni kanıt', right: 'Modelin güncellenmesini sağlayan bilimsel gözlem/veri' },
+      { left: 'Yörünge sırası', right: 'Gezegenlerin Güneş’e yakınlıktan uzaklığa dizilimi' }
+    ]
+  },
+
   'FB.6.1.3': {
     code: 'FB.6.1.3',
     unit: 'Güneş Sistemi',

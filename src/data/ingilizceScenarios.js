@@ -524,7 +524,147 @@ export const ENG_OUTCOME_BANK = {
     ]
   },
 
-  // 2. DÖNEM (2025-2026 PDF)
+  'ENG.6.4.V1': {
+    code: 'ENG.6.4.V1',
+    unit: 'Theme 4: Family Life & Home',
+    topic: 'Family Life & Home · Kelime Bilgisi',
+    title: 'Aile bireyleri, meslekler, ev bölümleri ve eşyalarla ilgili kelimeleri kullanabilme',
+    openEnded: [
+      {
+        styleTag: 'Vocabulary',
+        prompt: 'Write three rooms in a house and one piece of furniture found in each room.',
+        sampleAnswer: 'In the living room there is a sofa. In the bedroom there is a bed. In the kitchen there is a fridge.',
+        keyPoints: ['Living room / sofa', 'Bedroom / bed', 'Kitchen / fridge']
+      }
+    ],
+    fillBlank: [
+      {
+        sentence: 'My mother cooks dinner for our family in the _____.',
+        answer: 'kitchen',
+        wordBank: ['kitchen', 'garage', 'balcony', 'attic'],
+        explanation: 'Yemek pişirilen ev bölümü "kitchen" (mutfak) kelimesidir.'
+      },
+      {
+        sentence: 'My uncle works in a hospital and treats patients; he is a _____.',
+        answer: 'doctor',
+        wordBank: ['doctor', 'baker', 'pilot', 'farmer'],
+        explanation: 'Hastanede hastaları tedavi eden meslek "doctor" kelimesidir.'
+      }
+    ],
+    matchingPairs: [
+      { left: 'Living room', right: 'Oturma odası' },
+      { left: 'Kitchen', right: 'Mutfak' },
+      { left: 'Bedroom', right: 'Yatak odası' },
+      { left: 'Bathroom', right: 'Banyo' }
+    ]
+  },
+
+  'ENG.6.4.G1': {
+    code: 'ENG.6.4.G1',
+    unit: 'Theme 4: Family Life & Home',
+    topic: 'Family Life & Home · Dil Bilgisi',
+    title: 'Aile bireylerinin rutinleri ve ev yaşamını anlatan temel yapıları kullanabilme',
+    openEnded: [
+      {
+        styleTag: 'Grammar',
+        prompt: 'Write two sentences about where your family members work and what they do.',
+        sampleAnswer: 'My father works at a school. He is a teacher and he helps students learn.',
+        keyPoints: ['Simple present tense (-s)', 'Job + workplace']
+      }
+    ],
+    fillBlank: [
+      {
+        sentence: 'There _____ two comfortable armchairs in our living room.',
+        answer: 'are',
+        wordBank: ['are', 'is', 'am', 'be'],
+        explanation: 'Çoğul isimlerden önce "There are" kullanılır.'
+      },
+      {
+        sentence: 'My sister _____ her room every Saturday morning.',
+        answer: 'tidies',
+        wordBank: ['tidies', 'tidy', 'tidying', 'tidied'],
+        explanation: 'Geniş zamanda tekil özne (My sister) ile fiile -s/-ies takısı eklenir.'
+      }
+    ],
+    matchingPairs: [
+      { left: 'There is a bed', right: 'Tekil eşya varlığı bildirir' },
+      { left: 'There are chairs', right: 'Çoğul eşya varlığı bildirir' },
+      { left: 'She works at a bank', right: 'Üçüncü tekil şahıs rutin/meslek' },
+      { left: 'He lives in a flat', right: 'Konut türünü belirtir' }
+    ]
+  },
+
+  'ENG.6.5.V1': {
+    code: 'ENG.6.5.V1',
+    unit: 'Theme 5: Life in the Neighbourhood, City & Social Life',
+    topic: 'Neighbourhood & City · Kelime Bilgisi',
+    title: 'Mahalle, şehir/kırsal yaşam ve sosyal etkinliklerle ilgili kelimeleri tanıyabilme',
+    openEnded: [
+      {
+        styleTag: 'Comparison',
+        prompt: 'Write one difference between city life and country (village) life in English.',
+        sampleAnswer: 'City life is busy and crowded, while country life is quiet and peaceful.',
+        keyPoints: ['City: busy/crowded', 'Country: quiet/peaceful']
+      }
+    ],
+    fillBlank: [
+      {
+        sentence: 'You can borrow books and study quietly at the local _____.',
+        answer: 'library',
+        wordBank: ['library', 'bakery', 'pharmacy', 'stadium'],
+        explanation: 'Kitap ödünç alınıp ders çalışılan yer "library" (kütüphane) kelimesidir.'
+      },
+      {
+        sentence: 'People buy fresh bread and simit from the _____.',
+        answer: 'bakery',
+        wordBank: ['bakery', 'museum', 'hospital', 'cinema'],
+        explanation: 'Taze ekmek ve hamur işi alınan yer "bakery" (fırın) kelimesidir.'
+      }
+    ],
+    matchingPairs: [
+      { left: 'Library', right: 'Kütüphane' },
+      { left: 'Bakery', right: 'Fırın' },
+      { left: 'Pharmacy', right: 'Eczane' },
+      { left: 'Playground', right: 'Oyun parkı' }
+    ]
+  },
+
+  'ENG.6.5.G1': {
+    code: 'ENG.6.5.G1',
+    unit: 'Theme 5: Life in the Neighbourhood, City & Social Life',
+    topic: 'Neighbourhood & City · Dil Bilgisi',
+    title: 'Şehirdeki yerleri ve kırsal-kentsel yaşamı karşılaştırarak ifade edebilme',
+    openEnded: [
+      {
+        styleTag: 'Grammar',
+        prompt: 'Make a comparative sentence comparing a city and a village using "noisy" or "quiet".',
+        sampleAnswer: 'A city is noisier than a village. A village is quieter than a city.',
+        keyPoints: ['Comparative adjective (-er than)', 'Accurate contrast']
+      }
+    ],
+    fillBlank: [
+      {
+        sentence: 'The city centre is _____ crowded than our quiet neighbourhood.',
+        answer: 'more',
+        wordBank: ['more', 'most', 'very', 'much'],
+        explanation: 'Uzun sıfatların karşılaştırmasında "more + sıfat + than" kullanılır.'
+      },
+      {
+        sentence: 'We usually _____ basketball at the neighbourhood park on Sundays.',
+        answer: 'play',
+        wordBank: ['play', 'plays', 'playing', 'played'],
+        explanation: 'Geniş zamanda "we" öznesi ile fiil yalın hâlde kullanılır.'
+      }
+    ],
+    matchingPairs: [
+      { left: 'Quieter than', right: 'Daha sessiz' },
+      { left: 'More crowded than', right: 'Daha kalabalık' },
+      { left: 'Bigger than', right: 'Daha büyük' },
+      { left: 'More peaceful than', right: 'Daha huzurlu' }
+    ]
+  },
+
+  // 2. DÖNEM (2025-2026 PDF — Destekleyici / Önceki Program)
   'E6.6.R1': {
     code: 'E6.6.R1',
     unit: 'Occupations',

@@ -234,6 +234,41 @@ export const SOSYAL_OUTCOME_BANK = {
     ]
   },
 
+  'SB.6.3.3': {
+    code: 'SB.6.3.3',
+    unit: 'Ortak Mirasımız',
+    topic: 'İslamiyet’in Kabulü ve Türklerde Değişim',
+    title: 'İslamiyet’in kabulüyle Türklerin sosyal ve kültürel hayatlarında meydana gelen değişime tarihsel bağlam oluşturabilme',
+    openEnded: [
+      {
+        styleTag: 'Tarihsel Bağlam',
+        prompt: 'İslamiyet’in kabulüyle Türklerin sosyal, kültürel ve mimari hayatında meydana gelen iki önemli değişimi yazınız.',
+        sampleAnswer: 'Türkler yerleşik hayata daha hızlı geçerek cami, medrese, kervansaray ve külliye gibi kalıcı mimari eserler inşa etmiş; bilim, edebiyat ve vakıf kültüründe büyük gelişme göstermişlerdir. Arap alfabesi kullanılmaya başlanmış ve İslami bayramlar ile gelenekler toplumsal yaşamda yer edinmiştir.',
+        keyPoints: ['Cami, medrese ve kervansaray mimarisinin gelişmesi', 'Vakıf, yardımlaşma ve yerleşik yaşamın yaygınlaşması', 'Bilim ve edebiyatta İslam kültür çevresiyle etkileşim']
+      }
+    ],
+    fillBlank: [
+      {
+        sentence: 'İslamiyet’in kabulünden sonra Türk şehirlerinde eğitim ve bilim faaliyetlerinin yürütüldüğü kurumlara _____ denir.',
+        answer: 'medrese',
+        wordBank: ['medrese', 'kervansaray', 'bedesten', 'hisar'],
+        explanation: 'Medreseler, İslam dünyasında bilim ve eğitimin verildiği önemli kurumlardır.'
+      },
+      {
+        sentence: 'Ticaret yolları üzerinde yolcuların ve tüccarların güvenle konaklaması için yapılan yapılara _____ adı verilir.',
+        answer: 'kervansaray',
+        wordBank: ['kervansaray', 'hamam', 'çeşme', 'köprü'],
+        explanation: 'Kervansaraylar, ticaretin canlanması ve toplumsal dayanışma için inşa edilmiştir.'
+      }
+    ],
+    matchingPairs: [
+      { left: 'Medrese', right: 'Eğitim ve bilim çalışmalarının yapıldığı kurum' },
+      { left: 'Kervansaray', right: 'Ticaret yollarındaki konaklama ve güvenlik yapısı' },
+      { left: 'Vakıf', right: 'Toplumsal dayanışma ve hayır hizmetleri için kurulan yapı' },
+      { left: 'Külliye', right: 'Cami çevresinde medrese, şifahane ve aşevi bulunan yapılar bütünü' }
+    ]
+  },
+
   'SB.6.3.4': {
     code: 'SB.6.3.4',
     unit: 'Ortak Mirasımız',
