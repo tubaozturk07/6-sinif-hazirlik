@@ -50,36 +50,42 @@ export function buildSubjectMcqQuestions(subject, extras = null) {
     if (pairs.length >= 4) {
       const allRights = pairs.map((p) => p.right);
       const allLefts = pairs.map((p) => p.left);
+      const uniqueRights = new Set(allRights.map((r) => r.toLocaleLowerCase('tr-TR').trim())).size === allRights.length;
+      const uniqueLefts = new Set(allLefts.map((l) => l.toLocaleLowerCase('tr-TR').trim())).size === allLefts.length;
 
       pairs.forEach((pair, idx) => {
-        // Düz yön: Kavram -> Açıklama
-        const options = deterministicShuffle(allRights, `${subject.id}-${outcome.code}-mp-${idx}`);
-        const answerIndex = options.indexOf(pair.right);
-        if (answerIndex >= 0) {
-          questions.push({
-            id: `${subject.id}-mcq-mp-${outcome.code}-${idx}`,
-            conceptId: `${subject.id}-${outcome.code}`,
-            difficulty: idx % 2 === 0 ? 'kolay' : 'orta',
-            question: `[${outcome.topic}] "${pair.left}" kavramı veya ifadesi aşağıdakilerden hangisiyle eşleşir?`,
-            options,
-            answerIndex,
-            explanation: `"${pair.left}" ifadesinin doğru karşılığı: ${pair.right}.`
-          });
+        // Düz yön: Kavram -> Açıklama (tüm şıklar benzersizse)
+        if (uniqueRights) {
+          const options = deterministicShuffle(allRights, `${subject.id}-${outcome.code}-mp-${idx}`);
+          const answerIndex = options.indexOf(pair.right);
+          if (answerIndex >= 0) {
+            questions.push({
+              id: `${subject.id}-mcq-mp-${outcome.code}-${idx}`,
+              conceptId: `${subject.id}-${outcome.code}`,
+              difficulty: idx % 2 === 0 ? 'kolay' : 'orta',
+              question: `[${outcome.topic}] "${pair.left}" kavramı veya ifadesi aşağıdakilerden hangisiyle eşleşir?`,
+              options,
+              answerIndex,
+              explanation: `"${pair.left}" ifadesinin doğru karşılığı: ${pair.right}.`
+            });
+          }
         }
 
-        // Ters yön: Açıklama -> Kavram
-        const revOptions = deterministicShuffle(allLefts, `${subject.id}-${outcome.code}-mpr-${idx}`);
-        const revAnswerIndex = revOptions.indexOf(pair.left);
-        if (revAnswerIndex >= 0) {
-          questions.push({
-            id: `${subject.id}-mcq-mpr-${outcome.code}-${idx}`,
-            conceptId: `${subject.id}-${outcome.code}`,
-            difficulty: idx % 2 === 0 ? 'orta' : 'zor',
-            question: `[${outcome.topic}] "${pair.right}" açıklaması aşağıdakilerden hangisine aittir?`,
-            options: revOptions,
-            answerIndex: revAnswerIndex,
-            explanation: `"${pair.right}" açıklaması "${pair.left}" kavramına aittir.`
-          });
+        // Ters yön: Açıklama -> Kavram (tüm şıklar benzersizse)
+        if (uniqueLefts) {
+          const revOptions = deterministicShuffle(allLefts, `${subject.id}-${outcome.code}-mpr-${idx}`);
+          const revAnswerIndex = revOptions.indexOf(pair.left);
+          if (revAnswerIndex >= 0) {
+            questions.push({
+              id: `${subject.id}-mcq-mpr-${outcome.code}-${idx}`,
+              conceptId: `${subject.id}-${outcome.code}`,
+              difficulty: idx % 2 === 0 ? 'orta' : 'zor',
+              question: `[${outcome.topic}] "${pair.right}" açıklaması aşağıdakilerden hangisine aittir?`,
+              options: revOptions,
+              answerIndex: revAnswerIndex,
+              explanation: `"${pair.right}" açıklaması "${pair.left}" kavramına aittir.`
+            });
+          }
         }
       });
     }

@@ -3,6 +3,27 @@ import { BookOpenText, ChevronDown, ChevronUp, Lightbulb, Search, Sparkles } fro
 import { SCENARIO_SUBJECTS } from '../data/subjectsRegistry.js';
 import { CONCEPTS } from '../data/concepts.js';
 
+const DKAB_OUTCOME_TO_CONCEPTS = {
+  'DKAB.6.1.1': ['nubuvvet-risalet'],
+  'DKAB.6.1.2': ['vahiy-teblig'],
+  'DKAB.6.1.3': ['ilahi-kitaplar'],
+  'DKAB.6.1.4': ['felak-suresi'],
+  'DKAB.6.2.1': ['ramazan-oruc'],
+  'DKAB.6.2.2': ['sahur-imsak-iftar'],
+  'DKAB.6.2.3': ['mukabele-teravih-kadir'],
+  'DKAB.6.2.4': ['fitre-iftar-duasi'],
+  'DKAB.6.3.1': ['durustluk'],
+  'DKAB.6.3.2': ['merhamet'],
+  'DKAB.6.3.3': ['adap-nezaket'],
+  'DKAB.6.3.4': ['vatan-sehit-gazi'],
+  'DKAB.6.3.5': ['vatan-sehit-gazi'],
+  'DKAB.6.4.1': ['cahiliye-kabe'],
+  'DKAB.6.4.2': ['ailesi-cocuklugu'],
+  'DKAB.6.4.3': ['emin-hilfulfudul'],
+  'DKAB.6.4.4': ['fil-suresi'],
+  'DKAB.6.5.1': ['kultur-gelenek', 'ezan-salavat-mahya', 'mevlit-edebiyat', 'ilahi-musiki']
+};
+
 export default function SummariesView() {
   const [selectedSubjectId, setSelectedSubjectId] = useState(SCENARIO_SUBJECTS[0].id);
   const [selectedUnit, setSelectedUnit] = useState('Tümü');
@@ -118,7 +139,8 @@ export default function SummariesView() {
 
       <div className="summary-cards-grid summary-cards-grid-wide">
         {filtered.map((outcome) => {
-          const extra = subject.extras?.[outcome.code];
+          const shortCode = outcome.code.replace(/^DKAB\./, '');
+          const extra = subject.extras?.[outcome.code] || subject.extras?.[shortCode];
           const paragraphs = [];
           const highlights = [];
           const references = [];
@@ -150,21 +172,17 @@ export default function SummariesView() {
             }
           });
 
-          // DKAB için mevcut zengin kavram tanımlarını ve ayet/hadis notlarını da dahil et
+          // DKAB için açık eşleme tablosuyla doğru kavram tanımlarını ve ayet/hadis notlarını dahil et
           if (subject.id === 'dkab') {
-            const topicLower = outcome.topic.toLocaleLowerCase('tr-TR');
-            CONCEPTS.forEach((c) => {
-              const firstWord = topicLower.split(/[\s:,]+/).find((w) => w.length >= 4);
-              const matches =
-                c.term.toLocaleLowerCase('tr-TR').includes(topicLower) ||
-                (firstWord && c.term.toLocaleLowerCase('tr-TR').includes(firstWord));
-              if (matches) {
-                if (c.definition && !paragraphs.includes(c.definition)) {
-                  paragraphs.unshift(c.definition);
-                }
-                if (c.reference && !references.includes(c.reference)) {
-                  references.push(c.reference);
-                }
+            const mappedIds = DKAB_OUTCOME_TO_CONCEPTS[outcome.code] || [];
+            mappedIds.forEach((cid) => {
+              const c = CONCEPTS.find((item) => item.id === cid);
+              if (!c) return;
+              if (c.definition && !paragraphs.includes(c.definition)) {
+                paragraphs.unshift(c.definition);
+              }
+              if (c.reference && !references.includes(c.reference)) {
+                references.push(c.reference);
               }
             });
           }

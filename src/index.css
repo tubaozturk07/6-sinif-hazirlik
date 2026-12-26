@@ -574,8 +574,10 @@ input:focus-visible,
   position: relative;
   display: flex;
   align-items: center;
+  width: 100%;
 }
 
+.search-box > svg,
 .search-icon {
   position: absolute;
   left: 14px;
@@ -583,6 +585,7 @@ input:focus-visible,
   pointer-events: none;
 }
 
+.search-box > input,
 .search-input {
   width: 100%;
   min-height: 46px;
@@ -594,6 +597,7 @@ input:focus-visible,
   box-shadow: var(--shadow-sm);
 }
 
+.search-box > input:focus,
 .search-input:focus {
   border-color: var(--primary);
   outline: none;
@@ -1420,8 +1424,8 @@ input:focus-visible,
 /* Filter Tabs & Review List */
 .filter-tabs {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
-  overflow-x: auto;
   padding-bottom: 4px;
   margin-bottom: 12px;
 }
@@ -3119,7 +3123,7 @@ input:focus-visible,
   position: fixed;
   right: max(18px, var(--safe-right));
   bottom: max(20px, var(--safe-bottom));
-  z-index: 60;
+  z-index: 40;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -3134,6 +3138,10 @@ input:focus-visible,
   transition: background-color 0.14s ease, transform 0.14s ease;
 }
 
+body:has(.launch-dock-backdrop) .scroll-top-btn {
+  display: none;
+}
+
 .scroll-top-btn:hover {
   background: var(--primary-hover);
   transform: translateY(-2px);
@@ -3141,6 +3149,14 @@ input:focus-visible,
 
 /* Mobil üst menü uyumluluğu */
 @media (max-width: 720px) {
+  .chip {
+    white-space: normal;
+    flex-shrink: 1;
+    max-width: 100%;
+    text-align: left;
+    line-height: 1.25;
+  }
+
   .app-header-inner {
     flex-direction: column;
     align-items: stretch;

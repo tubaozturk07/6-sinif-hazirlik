@@ -278,7 +278,7 @@ export const MAT_OUTCOME_BANK = {
       { left: '1 km', right: '1000 m' },
       { left: '1 m', right: '100 cm' },
       { left: '1 cm', right: '10 mm' },
-      { left: '1 m', right: '10 dm' }
+      { left: '1 dm', right: '10 cm' }
     ]
   },
 

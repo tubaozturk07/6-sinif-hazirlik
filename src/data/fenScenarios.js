@@ -227,10 +227,10 @@ export const FEN_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: 'Su (nem)', right: 'Çimlenme için gerekli' },
-      { left: 'Oksijen', right: 'Çimlenme için gerekli' },
-      { left: 'Uygun sıcaklık', right: 'Çimlenme için gerekli' },
-      { left: 'Işık', right: 'Çimlenme için gerekli değil (büyüme için gerekli)' }
+      { left: 'Su (nem)', right: 'Tohumun şişip kabuğunu çatlatması için gerekli' },
+      { left: 'Oksijen', right: 'Tohumun solunum yapıp enerji üretmesi için gerekli' },
+      { left: 'Uygun sıcaklık', right: 'Çimlenme tepkimelerinin gerçekleşmesi için gerekli' },
+      { left: 'Işık', right: 'Çimlenme için gerekli değil, büyüme için gerekli' }
     ]
   },
 
@@ -691,10 +691,10 @@ export const FEN_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: 'Bakır tel', right: 'İletken madde' },
-      { left: 'Plastik kılıf', right: 'Yalıtkan madde' },
-      { left: 'Kuru tahta', right: 'Yalıtkan madde' },
-      { left: 'Tuzlu su', right: 'İletken sıvı' }
+      { left: 'Bakır tel', right: 'İletken katı madde' },
+      { left: 'Plastik kılıf', right: 'Kablo dışını kaplayan yalıtkan madde' },
+      { left: 'Kuru tahta', right: 'Doğal yalıtkan katı madde' },
+      { left: 'Tuzlu su', right: 'İletken sıvı çözelti' }
     ]
   },
 
