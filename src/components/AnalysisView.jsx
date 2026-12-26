@@ -158,14 +158,14 @@ export default function AnalysisView({
           <div className="metric-box metric-net">
             <Info size={18} aria-hidden="true" />
             <span className="metric-value">{formatNet(net)}</span>
-            <span className="metric-label">LGS Net</span>
+            <span className="metric-label">Net</span>
           </div>
         </div>
 
         <p className="net-info-note">
           <Info size={14} aria-hidden="true" />
           <span>
-            Net hesabı LGS esasına göre yapılmıştır: <strong>3 yanlış 1 doğruyu götürür</strong>{' '}
+            Net hesabı şu esasa göre yapılmıştır: <strong>3 yanlış 1 doğruyu götürür</strong>{' '}
             ({correct} − {wrong}/3 = {formatNet(net)} net, toplam {total} soru).
           </span>
         </p>

@@ -254,8 +254,8 @@ export default function App() {
                 <BookMarked size={20} />
               </span>
               <span className="brand-text">
-                <strong>DKAB 8</strong>
-                <small>TYMM · LGS</small>
+                <strong>DKAB 6</strong>
+                <small>TYMM · 6. Sınıf</small>
               </span>
             </button>
 

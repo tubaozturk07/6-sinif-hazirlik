@@ -1,6 +1,6 @@
-const DB_NAME = 'lgs-dikab-tymm-db';
+const DB_NAME = 'dkab6-tymm-db';
 const DB_VERSION = 1;
-const SEED_VERSION_KEY = 'lgs_dikab_seed_version';
+const SEED_VERSION_KEY = 'dkab6_seed_version';
 export const CURRENT_SEED_VERSION = '2026.2';
 
 function openDB() {
@@ -228,7 +228,7 @@ export async function clearAllUserData() {
 export async function exportUserData() {
   const [sessions, progress] = await Promise.all([getAllSessions(), getAllProgressMap()]);
   return {
-    app: 'lgs-dikab-tymm',
+    app: 'dkab-6-tymm',
     version: CURRENT_SEED_VERSION,
     exportedAt: new Date().toISOString(),
     sessions,
@@ -237,7 +237,7 @@ export async function exportUserData() {
 }
 
 export async function importUserData(payload) {
-  if (!payload || payload.app !== 'lgs-dikab-tymm' || !Array.isArray(payload.sessions)) {
+  if (!payload || payload.app !== 'dkab-6-tymm' || !Array.isArray(payload.sessions)) {
     throw new Error('Geçersiz yedek dosyası formatı.');
   }
 

@@ -122,12 +122,12 @@ export default function HomeView({
         <div className="hero-copy">
           <div className="hero-eyebrow">
             <Sparkles size={14} />
-            <span>TYMM 8. Sınıf · Din Kültürü ve Ahlak Bilgisi</span>
+            <span>TYMM 6. Sınıf · Din Kültürü ve Ahlak Bilgisi</span>
           </div>
           <h1 className="hero-title">Kavramları Öğren, Rastgele Sorularla Pekiştir</h1>
           <p className="hero-subtitle">
             İstediğin kavramı seç, açıklamasını incele, çözeceğin soru sayısını belirle ve anında
-            açıklamalı geri dönütle LGS’ye hazırlan.
+            açıklamalı geri dönütle derslere ve sınavlara hazırlan.
           </p>
         </div>
 
@@ -181,7 +181,7 @@ export default function HomeView({
           <input
             type="search"
             className="search-input"
-            placeholder="Kavram veya ünite ara (örn: tevekkül, zekât, istişare)..."
+            placeholder="Kavram veya ünite ara (örn: oruç, merhamet, Hılfü’l-Fudûl)..."
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             aria-label="Kavram ara"

@@ -7,28 +7,26 @@ const rootDir = resolve(__dirname, '..');
 const questionsDir = resolve(rootDir, 'src', 'data', 'questions');
 
 const EXPECTED_CONCEPTS = [
-  'kader',
-  'yasalar',
-  'irade',
-  'tevekkul',
-  'ecel-omur',
-  'rizik',
-  'zekat',
-  'sadaka',
-  'infak',
-  'nisap',
-  'fitre',
-  'din-birey-toplum',
-  'zarurat-i-hamse',
-  'asr-yusuf',
-  'emin',
-  'istisare',
-  'merhamet-adalet',
-  'cesaret-deger',
-  'vahiy-kaynaklar',
-  'kuran-konulari',
-  'kuran-ozellikleri',
-  'kissa'
+  'nubuvvet-risalet',
+  'vahiy-teblig',
+  'ilahi-kitaplar',
+  'felak-suresi',
+  'ramazan-oruc',
+  'sahur-imsak-iftar',
+  'mukabele-teravih-kadir',
+  'fitre-iftar-duasi',
+  'durustluk',
+  'merhamet',
+  'adap-nezaket',
+  'vatan-sehit-gazi',
+  'cahiliye-kabe',
+  'ailesi-cocuklugu',
+  'emin-hilfulfudul',
+  'fil-suresi',
+  'kultur-gelenek',
+  'ezan-salavat-mahya',
+  'mevlit-edebiyat',
+  'ilahi-musiki'
 ];
 
 const VALID_DIFFICULTIES = new Set(['kolay', 'orta', 'zor']);
@@ -45,7 +43,7 @@ const normalizeText = (str) =>
     .replace(/\s+/g, ' ')
     .trim();
 
-console.log('DKAB 8. Sınıf Soru Bankası Doğrulaması');
+console.log('DKAB 6. Sınıf Soru Bankası Doğrulaması');
 console.log('=====================================');
 
 for (const conceptId of EXPECTED_CONCEPTS) {

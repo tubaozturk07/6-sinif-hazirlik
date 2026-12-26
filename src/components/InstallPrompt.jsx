@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Download, Share, X } from 'lucide-react';
 
-const DISMISS_KEY = 'lgs_dikab_install_dismissed';
+const DISMISS_KEY = 'dkab6_install_dismissed';
 
 export default function InstallPrompt() {
   const [deferredPrompt, setDeferredPrompt] = useState(null);

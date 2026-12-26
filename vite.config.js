@@ -10,9 +10,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icon.svg'],
       manifest: {
-        name: 'DKAB 8. Sınıf · TYMM Kavram & Soru Bankası',
-        short_name: 'DKAB 8',
-        description: 'TYMM 8. Sınıf Din Kültürü ve Ahlak Bilgisi kavramları, her kavrama 50 soru, anlık geri dönüt ve analiz.',
+        name: 'DKAB 6. Sınıf · TYMM Kavram & Soru Bankası',
+        short_name: 'DKAB 6',
+        description: 'TYMM 6. Sınıf Din Kültürü ve Ahlak Bilgisi kavramları, her kavrama 65 soru, anlık geri dönüt ve analiz.',
         theme_color: '#0f766e',
         background_color: '#f4f7f6',
         display: 'standalone',

@@ -1,350 +1,320 @@
 export const UNITS = [
-  { id: 1, title: 'Kader İnancı', shortTitle: '1. Ünite', color: '#0f766e', accent: '#ccfbf1' },
-  { id: 2, title: 'Zekât ve Sadaka', shortTitle: '2. Ünite', color: '#b45309', accent: '#fef3c7' },
-  { id: 3, title: 'Din ve Hayat', shortTitle: '3. Ünite', color: '#4338ca', accent: '#e0e7ff' },
-  { id: 4, title: 'Hz. Muhammed’in Örnekliği', shortTitle: '4. Ünite', color: '#be123c', accent: '#ffe4e6' },
-  { id: 5, title: 'Kur’an-ı Kerim ve Özellikleri', shortTitle: '5. Ünite', color: '#0369a1', accent: '#e0f2fe' }
+  { id: 1, title: 'Peygamber ve İlahi Kitap İnancı', shortTitle: '1. Ünite', color: '#0f766e', accent: '#ccfbf1' },
+  { id: 2, title: 'Ramazan ve Oruç', shortTitle: '2. Ünite', color: '#b45309', accent: '#fef3c7' },
+  { id: 3, title: 'Ahlaki Davranışlar', shortTitle: '3. Ünite', color: '#4338ca', accent: '#e0e7ff' },
+  { id: 4, title: 'Peygamberliğinden Önce Hz. Muhammed', shortTitle: '4. Ünite', color: '#be123c', accent: '#ffe4e6' },
+  { id: 5, title: 'Kültürümüzdeki Dinî Motifler', shortTitle: '5. Ünite', color: '#0369a1', accent: '#e0f2fe' }
 ];
 
 export const CONCEPTS = [
-  // 1. ÜNİTE: KADER İNANCI
+  // 1. ÜNİTE: PEYGAMBER VE İLAHİ KİTAP İNANCI
   {
-    id: 'kader',
+    id: 'nubuvvet-risalet',
     unitId: 1,
-    term: 'Kader ve Kaza',
-    subtitle: 'Ölçü, plan ve gerçekleşme',
+    term: 'Nübüvvet, Risalet ve Peygamberlerin Sıfatları',
+    subtitle: 'Elçilik görevi ve beş temel sıfat',
     definition:
-      'Kader; Allah’ın (c.c.) sonsuz ilmi ve kudretiyle evrende olmuş ve olacak her şeyi bir ölçü, düzen ve plan içinde takdir etmesidir. Kaza ise kaderde takdir edilen olayların yeri ve zamanı geldiğinde Allah’ın (c.c.) yaratmasıyla gerçekleşmesidir.',
+      'Nübüvvet, Allah’ın (c.c.) insanlara rehberlik etmek üzere seçtiği kişilere peygamberlik vermesi; risalet ise bu elçilerin ilahî mesajları insanlara ulaştırma görevidir. Peygamberler Allah’ın mesajlarını doğru ve eksiksiz iletebilmek için sıdk, emanet, fetanet, ismet ve tebliğ sıfatlarına sahiptir.',
     keyPoints: [
-      'Kader sözlükte "ölçü, düzen, plan, güç yetirmek" anlamlarına gelir.',
-      'Kaza sözlükte "hükmetmek, emretmek, yerine getirmek" anlamlarına gelir.',
-      'Kader bir plan ve bilgi boyutunu; kaza ise bu planın fiilen gerçekleşmesini ifade eder.',
-      'Kader ve kaza inancı İslam’ın iman esaslarındandır ve evrendeki her şeyin başıboş olmadığını öğretir.'
+      'Nebi ve resul kavramları elçilik görevini ifade eder; kendisine yeni bir kitap verilen elçilere resul de denir.',
+      'Sıdk doğru olmak, emanet güvenilir olmak, fetanet ise akıllı ve zeki olmak anlamına gelir.',
+      'İsmet peygamberlerin günah işlemekten korunmuş olması, tebliğ ise vahyi eksiksiz duyurmasıdır.',
+      'Peygamberler de insandır; ancak Allah (c.c.) tarafından seçilip vahiyle desteklenirler ve bize örnek (üsve-i hasene) olurlar.'
     ],
-    reference: 'Kamer suresi, 49. ayet: "Biz her şeyi bir ölçüye göre yarattık."'
+    reference: 'Ahzâb suresi, 21. ayet: "Andolsun, Allah’ın Resulü’nde sizin için güzel bir örnek vardır."'
   },
   {
-    id: 'yasalar',
+    id: 'vahiy-teblig',
     unitId: 1,
-    term: 'Evrendeki Yasalar (Sünnetullah)',
-    subtitle: 'Fiziksel, biyolojik ve toplumsal yasalar',
+    term: 'Vahiy, Tebliğ ve Allah’ın Elçilerine Mesajı',
+    subtitle: 'İlahî bilginin insanlara ulaştırılması',
     definition:
-      'Allah’ın (c.c.) evreni bir düzen içinde yönetmek için koyduğu değişmez yasalara sünnetullah (âdetullah) denir. Bu yasalar fiziksel, biyolojik ve toplumsal yasalar olmak üzere üç ana başlıkta incelenir.',
+      'Vahiy, Allah’ın (c.c.) emir, yasak ve öğütlerini Cebrail (a.s.) aracılığıyla peygamberlerine bildirmesidir. Tebliğ ise peygamberlerin aldıkları vahyi hiçbir eksiltme veya ekleme yapmadan insanlara ulaştırmasıdır.',
     keyPoints: [
-      'Fiziksel yasalar madde ve enerjinin oluşumu, hareketi ve değişimiyle ilgilidir (yer çekimi, suyun kaldırma kuvveti, mevsimler).',
-      'Biyolojik yasalar canlıların yapısı, üremesi, beslenmesi ve yaşam koşullarıyla ilgilidir.',
-      'Toplumsal yasalar toplumların sağlıklı biçimde varlığını sürdürmesini sağlayan adalet, eşitlik, dürüstlük ve dayanışma gibi ilkelerdir.',
-      'Bu yasalar evrenseldir; zaman ve mekâna göre değişmez ve deney/gözlemle incelenebilir.'
+      'Vahiy meleği Cebrail (a.s.) Allah’ın mesajlarını peygamberlere getirmekle görevlidir.',
+      'Peygamberlerin temel görevi insanları tevhide (Allah’ın birliğine) çağırmak ve doğru yolu göstermektir.',
+      'Kur’an-ı Kerim’de peygamberlerin tebliğde sabırlı, kararlı ve merhametli davrandığı anlatılır.',
+      'Vahiy insanın aklıyla tek başına bilemeyeceği inanç, ibadet ve ahiret konularında rehberlik eder.'
     ],
-    reference: 'Fâtır suresi, 43. ayet: "Allah’ın yasasında hiçbir değişme bulamazsın."'
+    reference: 'Mâide suresi, 67. ayet: "Ey Peygamber! Rabbinden sana indirileni tebliğ et..."'
   },
   {
-    id: 'irade',
+    id: 'ilahi-kitaplar',
     unitId: 1,
-    term: 'İrade ve Sorumluluk',
-    subtitle: 'Küllî irade, cüz’î irade ve seçimlerimiz',
+    term: 'İlahi Kitaplar ve Suhuf',
+    subtitle: 'Tevrat, Zebur, İncil, Kur’an-ı Kerim ve sayfalar',
     definition:
-      'İrade, bir şeyi yapıp yapmama konusunda karar verebilme gücüdür. Allah’ın sınırsız ve mutlak iradesine küllî irade; insana verilen sınırlı seçme ve tercih etme gücüne ise cüz’î irade denir. İnsan cüz’î iradesiyle yaptığı tercihlerden sorumludur.',
+      'İlahi kitaplar, Allah’ın (c.c.) peygamberleri aracılığıyla insanlara gönderdiği kutsal kitaplardır. Dört büyük ilahi kitap Tevrat, Zebur, İncil ve Kur’an-ı Kerim’dir; daha az sayıda vahiy içeren sayfalara ise suhuf denir.',
     keyPoints: [
-      'Küllî irade yalnızca Allah’a (c.c.) aittir; cinsiyetimiz, ailemiz, doğum yerimiz ve ten rengimiz küllî irade kapsamındadır.',
-      'Cüz’î irade insanın kendi tercih alanıdır; ders çalışmak, doğruyu söylemek, iyilik veya kötülük seçmek gibi eylemler buraya girer.',
-      'Akıl ve irade sahibi olmak insanı diğer varlıklardan ayırır ve sorumluluğun temel şartıdır.',
-      '"Kaderimde ne varsa o olur" diyerek tembellik göstermek veya suçu kadere atmak yanlış kader anlayışıdır.'
-    ],
-    reference: 'İnsan suresi, 3. ayet: "Şüphesiz biz ona doğru yolu gösterdik; ister şükredici olsun ister nankör."'
-  },
-  {
-    id: 'tevekkul',
-    unitId: 1,
-    term: 'Tevekkül',
-    subtitle: 'Tedbir al, gayret et, Allah’a güven',
-    definition:
-      'Tevekkül; bir işin gerçekleşmesi için insanın üzerine düşen tüm tedbirleri aldıktan, gerekli çabayı gösterdikten sonra sonucu Allah’tan (c.c.) bekleyip O’na güvenmesidir.',
-    keyPoints: [
-      'Tevekkül asla tembellik, tedbirsizlik veya işi şansa bırakmak değildir.',
-      'Önce çalışmak ve önlem almak, ardından dua edip Allah’a dayanmak doğru tevekkül sırasıdır.',
-      'Çiftçinin tarlayı sürüp suladıktan sonra bol ürün için Allah’a dua etmesi en yaygın tevekkül örneğidir.',
-      'Tevekkül insana huzur verir, kaygıyı azaltır ve başarısızlık karşısında pes etmemeyi öğretir.'
-    ],
-    reference: 'Âl-i İmrân suresi, 159. ayet: "Kararını verdiğin zaman artık Allah’a tevekkül et (dayanıp güven)."'
-  },
-  {
-    id: 'ecel-omur',
-    unitId: 1,
-    term: 'Ömür ve Ecel',
-    subtitle: 'Yaşam süresi ve hayatın sonu',
-    definition:
-      'Ömür, insanın doğumundan ölümüne kadar geçen zaman dilimidir. Ecel ise Allah’ın (c.c.) takdir ettiği bu yaşam süresinin sona erdiği andır. Her canlının belirlenmiş bir ömrü ve eceli vardır.',
-    keyPoints: [
-      'Ömür dünya hayatının tamamını, ecel ise bu hayatın bittiği kesin anı ifade eder.',
-      'Sağlıklı yaşamak, trafik kurallarına uymak ve tehlikelerden kaçınmak insanın sorumluluğudur.',
-      'Eceli yalnızca Allah (c.c.) bilir; ne öne alınabilir ne de ertelenebilir.',
-      'Ömür ve ecel bilinci, insanın zamanını verimli ve iyilik yolunda değerlendirmesini sağlar.'
-    ],
-    reference: 'A’râf suresi, 34. ayet: "Her ümmetin bir eceli vardır. Ecelleri geldiğinde ne bir an erteleyebilirler ne de öne alabilirler."'
-  },
-  {
-    id: 'rizik',
-    unitId: 1,
-    term: 'Rızık, Emek ve Başarı',
-    subtitle: 'Helal kazanç ve çalışmanın değeri',
-    definition:
-      'Rızık, Allah’ın (c.c.) tüm canlıların yaşamlarını sürdürebilmesi için verdiği maddi ve manevi her türlü nimettir. İslam, rızkı ararken emek vermeyi, helal yoldan kazanmayı ve çalışkan olmayı emreder.',
-    keyPoints: [
-      'Rızık sadece yiyecek ve içecek değildir; sağlık, bilgi, hava, su, aile ve barınma da rızıktır.',
-      'İnsanın rızkına ulaşması için çaba göstermesi (emek) gerekir.',
-      'Rızkı veren Allah’tır (er-Rezzâk); ancak haksız kazanç, hile ve israftan kaçınmak kulun görevidir.',
-      'Başarı ve başarısızlıkta da insanın çalışma, planlama ve doğru yöntem kullanma sorumluluğu vardır.'
-    ],
-    reference: 'Necm suresi, 39. ayet: "İnsan için ancak çalıştığının karşılığı vardır."'
-  },
-
-  // 2. ÜNİTE: ZEKÂT VE SADAKA
-  {
-    id: 'zekat',
-    unitId: 2,
-    term: 'Zekât',
-    subtitle: 'Farz olan malî ibadet',
-    definition:
-      'Zekât; dinen zengin sayılan (nisap miktarı mala sahip) Müslümanların, yılda bir kez mallarının belirli bir oranını Allah rızası için Kur’an’da belirtilen ihtiyaç sahiplerine vermesidir.',
-    keyPoints: [
-      'Akıllı, ergenlik çağına girmiş, özgür ve nisap miktarı mala sahip Müslümanlara farzdır.',
-      'Malın üzerinden bir kamerî yıl (havelân-ı havel) geçmesi gerekir.',
-      'Altın, gümüş, para ve ticaret mallarının zekât oranı 1/40 (%2,5)’tir.',
-      'Tevbe suresi 60. ayette zekâtın verileceği 8 sınıf belirtilmiştir; bakmakla yükümlü olunan yakınlara (anne, baba, eş, çocuk, torun) zekât verilmez.'
-    ],
-    reference: 'Bakara suresi, 43. ayet: "Namazı dosdoğru kılın, zekâtı verin..."'
-  },
-  {
-    id: 'sadaka',
-    unitId: 2,
-    term: 'Sadaka ve Sadaka-i Cariye',
-    subtitle: 'Gönüllü iyilik ve kalıcı hayır',
-    definition:
-      'Sadaka; bir Müslümanın Allah rızası için yaptığı her türlü maddi ve manevi iyiliktir. Sadaka-i cariye ise insan öldükten sonra da sevabı devam eden kalıcı hayır işleridir.',
-    keyPoints: [
-      'Sadaka vermek için zengin olmak gerekmez; güler yüz, güzel söz ve birine yol göstermek de sadakadır.',
-      'Miktarı, zamanı ve verileceği yer konusunda zekât gibi katı sınırlar yoktur.',
-      'Okul, çeşme, cami, hastane yaptırmak, ağaç dikmek, faydalı eser bırakmak ve hayırlı evlat yetiştirmek sadaka-i cariyedir.',
-      'Sadaka verirken gösterişten (riyadan) ve başa kakmaktan kaçınmak gerekir.'
-    ],
-    reference: 'Hadis-i Şerif: "Güler yüzle kardeşini karşılaman da bir sadakadır."'
-  },
-  {
-    id: 'infak',
-    unitId: 2,
-    term: 'İnfak',
-    subtitle: 'Allah rızası için harcamak',
-    definition:
-      'İnfak; Müslümanın Allah’ın (c.c.) rızasını kazanmak amacıyla sahip olduğu mal ve imkânlardan ihtiyaç sahipleri ve hayır işleri için harcama yapmasıdır.',
-    keyPoints: [
-      'İnfak zekât ve sadakayı da kapsayan daha geniş bir kavramdır.',
-      'İnsanı cimrilik, bencillik ve dünya malına aşırı bağlılıktan korur.',
-      'Yardımlaşma ve dayanışma kültürünü canlı tutarak toplumsal barışı güçlendirir.',
-      'İnfak edilen malın temiz, helal ve kişinin kendi sevdiği şeylerden olması değerini artırır.'
-    ],
-    reference: 'Âl-i İmrân suresi, 92. ayet: "Sevdiğiniz şeylerden Allah yolunda harcamadıkça iyiliğe asla erişemezsiniz."'
-  },
-  {
-    id: 'nisap',
-    unitId: 2,
-    term: 'Nisap Miktarı',
-    subtitle: 'Dinen zenginlik ölçüsü',
-    definition:
-      'Nisap; temel ihtiyaçlar ve borçlar dışında bir Müslümanın dinen zengin sayılıp zekât vermekle ve kurban kesmekle yükümlü olması için belirlenen asgari mal miktarıdır.',
-    keyPoints: [
-      'Altında nisap ölçüsü yaklaşık 80,18 gram (85 gram) altındır.',
-      'Gümüşte nisap ölçüsü yaklaşık 561 gram (595 gram) gümüştür.',
-      'Nakit para ve ticaret malları altın değerine göre hesaplanır.',
-      'Oturulan ev, binek araç, ev eşyaları ve meslek aletleri (aslî ihtiyaçlar) nisap hesabına dâhil edilmez.'
-    ],
-    reference: 'Zekât oranı mal türüne göre değişir: para/altın 1/40, toprak ürünleri 1/10 (sulamasız) veya 1/20 (sulamalı).'
-  },
-  {
-    id: 'fitre',
-    unitId: 2,
-    term: 'Fitre (Sadaka-i Fıtır)',
-    subtitle: 'Ramazan’a özgü şükür ve dayanışma sadakası',
-    definition:
-      'Fitre (sadaka-i fıtır); Ramazan ayında, temel ihtiyaçları dışında nisap miktarı mala sahip Müslümanların, kendileri ve bakmakla yükümlü oldukları kişiler için bayram namazından önce ihtiyaç sahiplerine verdikleri vacip bir sadakadır.',
-    keyPoints: [
-      'Verilmesi vacip bir ibadettir ve Ramazan ayına özgüdür.',
-      'Ölçüsü bir kişinin bir günlük normal yiyecek ihtiyacı kadardır.',
-      'Bayram namazından önce verilmesi gerekir; böylece yoksullar da bayram sevincine ortak olur.',
-      'Ailedeki her birey için ayrı ayrı hesaplanır.'
-    ],
-    reference: 'Fitre, oruç tutanların eksiklerini tamamlama ve toplumsal dayanışmayı artırma amacı taşır.'
-  },
-
-  // 3. ÜNİTE: DİN VE HAYAT
-  {
-    id: 'din-birey-toplum',
-    unitId: 3,
-    term: 'Din, Birey ve Toplum',
-    subtitle: 'Anlam arayışı ve toplumsal huzur',
-    definition:
-      'Din; akıl sahibi insanları kendi özgür iradeleriyle iyiliğe ve mutluluğa yönlendiren ilahî kurallar bütünüdür. Bireye hayatın anlamını kazandırırken toplumda adalet, güven, kardeşlik ve huzurun oluşmasını sağlar.',
-    keyPoints: [
-      'İnsanın doğasında inanma ve yüce bir varlığa sığınma duygusu (fıtrat) vardır.',
-      'Din bireyin umudunu güçlendirir, zorluklar karşısında sabır ve dayanıklılık kazandırır.',
-      'Toplumsal açıdan hak, hukuk, merhamet, dayanışma ve yardımlaşmayı teşvik eder.',
-      'Cami, cuma ve bayram namazları, zekât ve sadaka gibi ibadetler toplumsal birlikteliği pekiştirir.'
-    ],
-    reference: 'Rûm suresi, 30. ayet: "Yüzünü dosdoğru dine, Allah’ın insanları yarattığı fıtrata çevir."'
-  },
-  {
-    id: 'zarurat-i-hamse',
-    unitId: 3,
-    term: 'Dinin Temel Gayesi (Zarûrat-ı Hamse)',
-    subtitle: 'Beş temel değerin korunması',
-    definition:
-      'İslam dininin bireyin ve toplumun huzurunu sağlamak için korumayı hedeflediği beş temel değer vardır: canın, aklın, malın, neslin ve dinin korunması. Bunlara Zarûrat-ı Hamse denir.',
-    keyPoints: [
-      'Canın korunması: İnsan hayatının kutsal sayılması, haksız öldürmenin ve zarar vermenin yasaklanması.',
-      'Aklın korunması: Alkollü içki ve uyuşturucu gibi aklı örten maddelerin haram kılınması.',
-      'Malın korunması: Hırsızlık, gasp, rüşvet, kumar ve faizin yasaklanıp helal kazancın korunması.',
-      'Neslin ve dinin korunması: Aile kurumunun ve sağlığın gözetilmesi; inanç özgürlüğü ile doğru dini bilginin korunması.'
-    ],
-    reference: 'Mâide suresi, 32. ayet: "Kim bir insanı yaşatırsa bütün insanları yaşatmış gibi olur."'
-  },
-  {
-    id: 'asr-yusuf',
-    unitId: 3,
-    term: 'Asr Suresi ve Hz. Yusuf Kıssası',
-    subtitle: 'Zaman, iman, salih amel, sabır ve iffet',
-    definition:
-      'Asr suresi insanın zarardan kurtulması için dört temel ilkeyi (iman, salih amel, hakkı ve sabrı tavsiye) öğretir. Hz. Yusuf kıssası ise sabır, iffet, affedicilik, dürüstlük ve Allah’a güvenin en güzel örneklerini sunar.',
-    keyPoints: [
-      'Asr "zaman, çağ" anlamına gelir ve zamanın insan için en değerli sermaye olduğunu vurgular.',
-      'Kurtuluşun dört şartı: iman etmek, salih amel işlemek, hakkı ve sabrı birbirine tavsiye etmektir.',
-      'Hz. Yusuf (a.s.) kardeşlerinin kıskançlığına ve haksız hapse rağmen sabretmiş ve iffetini korumuştur.',
-      'Mısır’da yetki sahibi olduğunda adaletli ve güvenilir yönetim sergilemiş, kardeşlerini affetmiştir.'
-    ],
-    reference: 'Asr suresi: "Asra yemin olsun ki insan gerçekten ziyandadır. Ancak iman edip salih amel işleyenler..."'
-  },
-
-  // 4. ÜNİTE: HZ. MUHAMMED'İN ÖRNEKLİĞİ
-  {
-    id: 'emin',
-    unitId: 4,
-    term: 'Doğruluk ve Güvenilirlik (el-Emîn)',
-    subtitle: 'Sözde, davranışta ve emanette dürüstlük',
-    definition:
-      'Hz. Muhammed (s.a.v.) peygamberliğinden önce de sonra da dürüstlüğü, sözünde durması ve emanetlere sahip çıkması sebebiyle toplumda "Muhammedü’l-Emîn" (güvenilir Muhammed) olarak tanınmıştır.',
-    keyPoints: [
-      'Sıdk doğruluk, emanet ise güvenilir olmak demektir; ikisi de peygamberlerin temel sıfatlarındandır.',
-      'Mekkeliler ona düşmanlık ettikleri dönemlerde bile değerli eşyalarını ona emanet etmişlerdir.',
-      'Şaka yaparken dahi yalan söylemekten kaçınmış, verilen sözlerin tutulmasını emretmiştir.',
-      'Hicret gecesinde bile emanetlerin sahiplerine iadesi için Hz. Ali’yi (r.a.) geride bırakmıştır.'
-    ],
-    reference: 'Hadis-i Şerif: "Bizi aldatan bizden değildir."'
-  },
-  {
-    id: 'istisare',
-    unitId: 4,
-    term: 'İstişare (Danışma)',
-    subtitle: 'Ortak akıl ve bilgiye değer verme',
-    definition:
-      'İstişare; önemli bir konuda karar vermeden önce bilgili, tecrübeli ve güvenilir kimselerin görüşlerine başvurmak, fikir alışverişinde bulunmaktır.',
-    keyPoints: [
-      'Hz. Muhammed (s.a.v.) vahiy dışındaki toplumsal ve savaşla ilgili işlerde sahabeleriyle istişare ederdi.',
-      'Hendek Savaşı’nda Selman-ı Fârisî’nin hendek kazma önerisini kabul etmesi ünlü bir örnektir.',
-      'Uhud ve Bedir savaşları öncesinde de ashabın fikirlerini dinlemiştir.',
-      'İstişare hata payını azaltır, birlik ve beraberliği güçlendirir ve karşıdaki kişiye değer verildiğini gösterir.'
-    ],
-    reference: 'Şûrâ suresi, 38. ayet: "Onların işleri aralarında danışma (istişare) iledir."'
-  },
-  {
-    id: 'merhamet-adalet',
-    unitId: 4,
-    term: 'Merhamet, Affedicilik ve Adalet',
-    subtitle: 'Şefkatli kalp ve hakkı gözetme',
-    definition:
-      'Hz. Muhammed (s.a.v.) tüm insanlara, çocuklara, yaşlılara, hayvanlara ve doğaya karşı merhametli; kin gütmeyen ve affedici; insanlar arasında ayrım yapmadan hakkı gözeten adaletli bir önderdir.',
-    keyPoints: [
-      'Kur’an-ı Kerim’de "âlemlere rahmet" olarak nitelendirilmiştir.',
-      'Mekke’nin fethi sırasında kendisine yıllarca zulmedenleri bile affetmiştir.',
-      'Tâif’te taşlanmasına rağmen halkı için beddua değil hidayet duası etmiştir.',
-      'Adalet konusunda akrabalık, zenginlik veya makama göre ayrıcalık tanımamış; işçinin ücretinin teri kurumadan verilmesini öğütlemiştir.'
-    ],
-    reference: 'Enbiyâ suresi, 107. ayet: "Biz seni ancak âlemlere rahmet olarak gönderdik."'
-  },
-  {
-    id: 'cesaret-deger',
-    unitId: 4,
-    term: 'Cesaret, Kararlılık ve İnsana Değer',
-    subtitle: 'Davasında sebat ve eşit insan onuru',
-    definition:
-      'Hz. Muhammed (s.a.v.) tevhid mücadelesinde baskı, boykot ve tehditler karşısında cesaret ve kararlılık göstermiştir. Irk, cinsiyet, zenginlik veya statü gözetmeden her insana değer vermiştir.',
-    keyPoints: [
-      'Müşriklerin mal, mülk ve liderlik tekliflerine karşı davasından asla vazgeçmemiştir.',
-      'Hicret yolculuğunda Sevr Mağarası’nda Hz. Ebu Bekir’i "Üzülme, Allah bizimledir" sözüyle teselli etmiştir.',
-      'Kadınların, çocukların, kölelerin, kimsesizlerin ve farklı inançtan insanların haklarını gözetmiştir.',
-      'Veda Hutbesi’nde üstünlüğün ırkta değil takvada olduğunu ilan ederek evrensel insan haklarını vurgulamıştır.'
-    ],
-    reference: 'Veda Hutbesi: "Arab’ın Arap olmayana üstünlüğü yoktur; üstünlük ancak takva iledir."'
-  },
-
-  // 5. ÜNİTE: KUR'AN-I KERİM VE ÖZELLİKLERİ
-  {
-    id: 'vahiy-kaynaklar',
-    unitId: 5,
-    term: 'Vahiy ve İslam’ın Temel Kaynakları',
-    subtitle: 'Kur’an-ı Kerim ve Sünnet',
-    definition:
-      'Vahiy, Allah’ın (c.c.) peygamberleri aracılığıyla insanlara gönderdiği ilahî bilgi ve mesajlardır. İslam dininin iki temel kaynağı Allah’ın kelamı olan Kur’an-ı Kerim ve Hz. Muhammed’in (s.a.v.) sünnetidir.',
-    keyPoints: [
-      'Vahiy meleği Cebrail (a.s.) aracılığıyla Hz. Muhammed’e (s.a.v.) 23 yılda indirilmiştir.',
-      'Kur’an-ı Kerim ilk ve en güvenilir ana kaynaktır; ayet ve surelerden oluşur.',
-      'Sünnet, Peygamberimizin söz, fiil ve onaylarını ifade eder; Kur’an’ı açıklar ve uygulamalı olarak gösterir.',
-      'İlk inen ayetler Alak suresinin ilk beş ayetidir (610 yılı, Kadir Gecesi, Hira Mağarası).'
-    ],
-    reference: 'Nahl suresi, 44. ayet: "İnsanlara kendilerine indirileni açıklaman için sana bu Zikr’i (Kur’an’ı) indirdik."'
-  },
-  {
-    id: 'kuran-konulari',
-    unitId: 5,
-    term: 'Kur’an-ı Kerim’in Ana Konuları',
-    subtitle: 'İnanç, ibadet, ahlak, kıssa ve muamelat',
-    definition:
-      'Kur’an-ı Kerim insanın hem dünya hem ahiret mutluluğunu hedefler. Ana konuları inanç (itikat), ibadet, ahlak, kıssalar ve toplumsal hayatı düzenleyen hükümlerdir (muamelat).',
-    keyPoints: [
-      'İnanç: Allah’ın birliği (tevhid), melekler, kitaplar, peygamberler, ahiret ve kader esasları.',
-      'İbadet: Namaz, oruç, zekât, hac, dua ve kurban gibi Allah’a kulluk görevleri.',
-      'Ahlak: Doğruluk, sabır, merhamet, adalet, anne-babaya saygı, yalan ve gıybetten sakınma.',
-      'Kıssalar ve muamelat: Geçmiş peygamber/toplum hikâyeleri ile aile, ticaret ve hukuk ilkeleri.'
-    ],
-    reference: 'Kur’an’ın konuları bir bütün oluşturur; inanç ibadeti, ibadet ise güzel ahlakı besler.'
-  },
-  {
-    id: 'kuran-ozellikleri',
-    unitId: 5,
-    term: 'Kur’an-ı Kerim’in Temel Özellikleri',
-    subtitle: 'Hidayet, hıfz, evrensellik ve açıklık',
-    definition:
-      'Kur’an-ı Kerim son ilahî kitaptır; tüm insanlığa hitap eder (evrensel), değiştirilmeden korunmuştur (hıfz), doğru yolu gösterir (hidayet) ve aklı kullanmaya davet eder.',
-    keyPoints: [
-      'Hidayet: İnsanı karanlıklardan aydınlığa, doğru yola çıkaran rehberdir.',
-      'Hıfz / Korunmuşluk: İndirildiği günden beri tek bir harfi dahi değişmemiştir.',
-      'Evrensellik: Belirli bir millete ya da çağa değil, kıyamete kadar tüm insanlığa hitap eder.',
-      'Aklı ve düşünmeyi teşvik eder; "düşünmez misiniz, akletmez misiniz?" gibi sorularla sorgulatır.'
+      'Tevrat Hz. Musa’ya (a.s.), Zebur Hz. Davud’a (a.s.), İncil Hz. İsa’ya (a.s.) ve Kur’an-ı Kerim Hz. Muhammed’e (s.a.v.) indirilmiştir.',
+      'Suhuf; Hz. Âdem’e 10, Hz. Şit’e 50, Hz. İdris’e 30 ve Hz. İbrahim’e 10 sayfa olarak gönderilmiştir.',
+      'Önceki ilahi kitaplar zamanla insanlar tarafından değişikliğe uğramış, Kur’an-ı Kerim ise Allah’ın koruması altında günümüze dek değişmeden gelmiştir.',
+      'Kur’an-ı Kerim son ilahi kitaptır; tüm insanlığa hitap eder ve kıyamete kadar geçerlidir.'
     ],
     reference: 'Hicr suresi, 9. ayet: "Şüphesiz o Zikr’i (Kur’an’ı) biz indirdik ve onu mutlaka biz koruyacağız."'
   },
   {
-    id: 'kissa',
-    unitId: 5,
-    term: 'Kıssa ve İbret (Peygamberler)',
-    subtitle: 'Hz. Nuh, Hz. Musa, Hz. Şuayb ve Hz. Yusuf',
+    id: 'felak-suresi',
+    unitId: 1,
+    term: 'Felak Suresi ve Anlamı',
+    subtitle: 'Kötülüklerden yalnızca Allah’a sığınmak',
     definition:
-      'Kıssa, Kur’an-ı Kerim’de geçmiş peygamberler ve toplulukların başından geçen, insanlara öğüt ve ibret vermek amacıyla anlatılan gerçek olaylardır.',
+      'Felak suresi, Kur’an-ı Kerim’in 113. suresidir ve 5 ayetten oluşur. İnsanın karşılaştığı her türlü görünür ve görünmez kötülükten sabahın Rabbi olan Allah’a (c.c.) sığınmasını öğretir.',
     keyPoints: [
-      'Hz. Nuh (a.s.): Uzun yıllar tevhidi sabırla tebliğ etmiş, Allah’ın emriyle gemi inşa ederek inananları tufandan kurtarmıştır.',
-      'Hz. Musa (a.s.): Firavun’un zulmüne karşı tevhid mücadelesi vermiş, kendisine Tevrat indirilmiştir.',
-      'Hz. Şuayb (a.s.): Medyen ve Eyke halkını ölçü ve tartıda hile yapmamaya, dürüst ticarete davet etmiştir.',
-      'Hz. Yusuf (a.s.): Sabır, iffet, adalet ve affediciliğiyle örnek olmuş; kıssaların en güzeli (Ahsenü’l-Kasas) olarak anılmıştır.'
+      'Felak kelimesi "sabah aydınlığı" anlamına gelir; sure adını ilk ayetten alır.',
+      'Nâs suresi ile birlikte koruyucu anlamında "Muavvizeteyn" (iki sığınılan sure) olarak anılır.',
+      'Yaratılanların şerrinden, karanlığın çöktüğü gecenin şerrinden, düğümlere üfleyenlerin ve haset edenin şerrinden Allah’a sığınılır.',
+      'İnsanın korku ve kaygılarda batıl inançlara değil yalnızca Yüce Allah’a güvenmesi gerektiğini vurgular.'
     ],
-    reference: 'Yûsuf suresi, 111. ayet: "Andolsun onların kıssalarında akıl sahipleri için büyük ibretler vardır."'
+    reference: 'Felak suresi, 1. ayet: "De ki: Yarattığı şeylerin şerrinden, sabahın Rabbine sığınırım."'
+  },
+
+  // 2. ÜNİTE: RAMAZAN VE ORUÇ
+  {
+    id: 'ramazan-oruc',
+    unitId: 2,
+    term: 'Ramazan Ayı ve Oruç İbadeti',
+    subtitle: 'Farz olan oruç ve sabır eğitimi',
+    definition:
+      'Ramazan, Kur’an-ı Kerim’in indirilmeye başlandığı mübarek aydır. Oruç ise imsak vaktinden iftar vaktine kadar ibadet niyetiyle yeme, içme ve orucu bozan davranışlardan uzak durmaktır.',
+    keyPoints: [
+      'Ramazan orucu akıllı, ergenlik çağına girmiş ve sağlığı elveren Müslümanlara farzdır.',
+      'İslam’ın beş şartından biri olan oruç, insanın iradesini güçlendirir ve sabrı öğretir.',
+      'Oruç sadece mideyle değil; dil, göz, el ve gönülle de kötülüklerden uzak durmayı gerektirir.',
+      'Açlık ve susuzluğu deneyimleyen insan, ihtiyaç sahiplerinin hâlini daha iyi anlar ve şükreder.'
+    ],
+    reference: 'Bakara suresi, 183. ayet: "Ey iman edenler! Oruç sizden öncekilere farz kılındığı gibi size de farz kılındı."'
+  },
+  {
+    id: 'sahur-imsak-iftar',
+    unitId: 2,
+    term: 'Sahur, İmsak ve İftar',
+    subtitle: 'Orucun başlangıç ve bitiş vakitleri',
+    definition:
+      'Sahur, oruç tutmak için imsak vaktinden önce kalkılıp yenilen yemektir. İmsak, orucun başladığı vakit; iftar ise akşam ezanının okunmasıyla orucun açıldığı zamandır.',
+    keyPoints: [
+      'Sahura kalkmak Peygamberimizin sünnetidir; hem bedene güç verir hem de bereketlidir.',
+      'İmsak vaktinin girmesiyle yeme içme bırakılır ve sabah namazının vakti girer.',
+      'Akşam ezanıyla birlikte iftar yapılır; orucun hurma veya su ile açılması sünnettir.',
+      'Niyet etmek orucun şartlarındandır; kalpten geçirmek yeterli olduğu gibi dil ile de söylenebilir.'
+    ],
+    reference: 'Hadis-i Şerif: "Sahura kalkın, çünkü sahurda bereket vardır."'
+  },
+  {
+    id: 'mukabele-teravih-kadir',
+    unitId: 2,
+    term: 'Mukabele, Teravih ve Kadir Gecesi',
+    subtitle: 'Ramazan’a özgü ibadet ve mübarek gece',
+    definition:
+      'Mukabele, Ramazan’da Kur’an-ı Kerim’in bir kişinin okuyup diğerlerinin takip etmesi şeklinde hatmedilmesidir. Teravih, Ramazan gecelerinde kılınan sünnet namaz; Kadir Gecesi ise Kur’an’ın indirilmeye başlandığı en mübarek gecedir.',
+    keyPoints: [
+      'Mukabele geleneği Cebrail (a.s.) ile Hz. Muhammed’in (s.a.v.) her Ramazan Kur’an’ı karşılıklı okumasına dayanır.',
+      'Teravih namazı yatsı namazından sonra 20 rekât olarak cemaatle veya bireysel kılınabilir.',
+      'Kadir Gecesi Ramazan ayının 27. gecesi olarak ihya edilir; bin aydan daha hayırlıdır.',
+      'Bu ibadetler Ramazan ayında birlik, kardeşlik ve manevi huzuru güçlendirir.'
+    ],
+    reference: 'Kadir suresi, 3. ayet: "Kadir Gecesi bin aydan daha hayırlıdır."'
+  },
+  {
+    id: 'fitre-iftar-duasi',
+    unitId: 2,
+    term: 'Fitre (Fıtır Sadakası) ve İftar Duası',
+    subtitle: 'Ramazan’da paylaşma ve şükür',
+    definition:
+      'Fitre (sadaka-i fıtır), Ramazan ayında dinen zengin sayılan Müslümanların ailedeki her birey için bayram namazından önce ihtiyaç sahiplerine verdikleri vacip sadakadır. İftar duası ise oruç açarken Allah’a (c.c.) şükredip bağışlanma dilemektir.',
+    keyPoints: [
+      'Fitre miktarı bir kişinin bir günlük normal yiyecek ihtiyacı kadardır.',
+      'Bayram namazından önce verilmesi gerekir ki ihtiyaç sahipleri de bayram sevincini yaşayabilsin.',
+      'Oruç tutanın nimetler için şükretmesi ve sofrada dua etmesi güzel bir ibadet bilincidir.',
+      'İftar sofraları paylaşma, misafirperverlik ve yardımlaşma kültürünü canlı tutar.'
+    ],
+    reference: 'İftar duası: "Allah’ım! Senin rızan için oruç tuttum, sana inandım, sana güvendim ve senin rızkınla orucumu açtım."'
+  },
+
+  // 3. ÜNİTE: AHLAKİ DAVRANIŞLAR
+  {
+    id: 'durustluk',
+    unitId: 3,
+    term: 'Dürüstlük ve Doğruluk',
+    subtitle: 'Sözde, işte ve özde dosdoğru olmak',
+    definition:
+      'Dürüstlük (sıdk), kişinin sözleri, davranışları ve niyetlerinde doğru olması; yalan, hile, aldatma ve ikiyüzlülükten uzak durmasıdır. Güvenilir bir toplumun temelidir.',
+    keyPoints: [
+      'Doğru sözlü olmak ve emanete sahip çıkmak İslam’ın en temel ahlak ilkelerindendir.',
+      'Ölçü ve tartıda hile yapmamak, sınavda kopya çekmemek ve sözünde durmak dürüstlük örneğidir.',
+      'Yalan söylemek insanın kendisine ve başkalarına olan güvenini zedeler.',
+      'Hz. Muhammed (s.a.v.) doğruluğu sayesinde toplumda "el-Emîn" (güvenilir) olarak tanınmıştır.'
+    ],
+    reference: 'Hûd suresi, 112. ayet: "Emrolunduğun gibi dosdoğru ol!"'
+  },
+  {
+    id: 'merhamet',
+    unitId: 3,
+    term: 'Merhamet, Şefkat ve Yardımlaşma',
+    subtitle: 'Tüm canlılara karşı ince kalplilik',
+    definition:
+      'Merhamet, acıma ve şefkat duygusuyla canlılara karşı nazik davranmak, onların sıkıntılarını gidermeye çalışmaktır. Yardımlaşma ise imkânlarımızı ihtiyaç sahipleriyle paylaşarak toplumsal dayanışmayı sağlamaktır.',
+    keyPoints: [
+      'İslam yalnızca insanlara değil; hayvanlara, bitkilere ve doğaya karşı da merhametli olmayı emreder.',
+      'Yaşlılara, çocuklara, hastalara ve kimsesizlere destek olmak merhametin somut göstergesidir.',
+      'Güler yüz göstermek, gönül almak ve birinin yükünü hafifletmek de iyilik ve sadakadır.',
+      'Empati kurmak, başkalarının duygularını anlayıp ona göre davranmamızı sağlar.'
+    ],
+    reference: 'Hadis-i Şerif: "Merhamet etmeyene merhamet olunmaz."'
+  },
+  {
+    id: 'adap-nezaket',
+    unitId: 3,
+    term: 'Adap ve Nezaket Kuralları',
+    subtitle: 'İletişimde, sofrada ve toplumda görgü',
+    definition:
+      'Adap ve nezaket; insanların birbirlerine saygılı, ölçülü ve incelikli davranmasını sağlayan görgü ve ahlak kurallarıdır. Selamlaşma, konuşma, dinleme, sofra ve misafirlik adabını kapsar.',
+    keyPoints: [
+      'Selamlaşmak insanlar arasında sevgi, güven ve barış ortamı oluşturur.',
+      'Konuşurken kaba sözlerden kaçınmak, sözü kesmeden dinlemek ve teşekkür/özür ifadelerini kullanmak nezakettir.',
+      'Sofra adabında besmele çekmek, israf etmemek ve yemek bitince şükretmek önemlidir.',
+      'Büyüklere saygı, küçüklere sevgi ve başkalarının özel hayatına özen göstermek temel adap kurallarıdır.'
+    ],
+    reference: 'İsrâ suresi, 53. ayet: "Kullarıma söyle, sözün en güzelini söylesinler."'
+  },
+  {
+    id: 'vatan-sehit-gazi',
+    unitId: 3,
+    term: 'Vatan Sevgisi, Şehitlik, Gazilik ve Kunut Duaları',
+    subtitle: 'Milli ve manevi değerlere bağlılık',
+    definition:
+      'Vatan sevgisi, yaşadığımız topraklara bağlı olmak, bağımsızlığını korumak ve ülkenin gelişmesi için çalışmaktır. Allah yolunda ve vatan savunmasında canını verenlere şehit, sağ dönenlere ise gazi denir. Vitir namazında okunan Kunut duaları da Allah’tan yardım, bağışlanma ve hayır istemeyi öğretir.',
+    keyPoints: [
+      'Vatanımızı sevmek; görevlerimizi en iyi şekilde yapmak, çevremizi korumak ve birlik içinde yaşamaktır.',
+      'Şehitlik ve gazilik dinimizde ve kültürümüzde çok yüce manevi makamlardır.',
+      'Kunut Duaları (Allâhümme innâ nestaînüke… ve Allâhümme iyyâke na’büdü…) vitir namazının son rekâtında tekbir alınıp okunur.',
+      'Kunut dualarında Allah’tan bağışlanma, hidayet ve rahmet dilenir; yalnızca O’na güvenildiği ifade edilir.'
+    ],
+    reference: 'Bakara suresi, 154. ayet: "Allah yolunda öldürülenlere ’ölüler’ demeyin. Bilakis onlar diridirler..."'
+  },
+
+  // 4. ÜNİTE: PEYGAMBERLİĞİNDEN ÖNCE HZ. MUHAMMED
+  {
+    id: 'cahiliye-kabe',
+    unitId: 4,
+    term: 'Cahiliye Dönemi ve Kâbe',
+    subtitle: 'İslam öncesi Arap Yarımadası ve tevhid merkezi',
+    definition:
+      'Cahiliye Dönemi, İslam’dan önce Arap Yarımadası’nda putperestliğin, adaletsizliğin, kabile kavgalarının ve kötü alışkanlıkların yaygın olduğu döneme verilen addır. Kâbe ise Hz. İbrahim (a.s.) ve Hz. İsmail (a.s.) tarafından inşa edilen tevhid mabedidir.',
+    keyPoints: [
+      'Cahiliye Dönemi’nde insanlar kendi elleriyle yaptıkları putlara tapıyor, kız çocuklarına değer vermiyor ve köleliği yaygınlaştırıyordu.',
+      'Kâbe Mekke şehrindedir; İslam öncesinde putlarla doldurulmuş olsa da kutsal ve ziyaret edilen bir merkezdi.',
+      'Toplumda az sayıda da olsa putlara tapmayıp Hz. İbrahim’in (a.s.) dinine bağlı kalan "hanifler" vardı.',
+      'Şiir, hitabet ve misafirperverlik ise o dönem Arap toplumunun öne çıkan kültürel özellikleriydi.'
+    ],
+    reference: 'Âl-i İmrân suresi, 96. ayet: "Şüphesiz, insanlar için kurulan ilk mabet, Mekke’deki (Kâbe)dir."'
+  },
+  {
+    id: 'ailesi-cocuklugu',
+    unitId: 4,
+    term: 'Hz. Muhammed’in (s.a.v.) Ailesi ve Çocukluğu',
+    subtitle: 'Doğumu, sütannesi, dedesi ve amcası',
+    definition:
+      'Hz. Muhammed (s.a.v.) 571 yılında Mekke’de Kureyş kabilesinin Hâşimoğulları kolunda dünyaya geldi. Babası Abdullah, annesi Âmine’dir. Küçük yaşta hem yetim hem öksüz kalmış; dedesi Abdülmuttalib ve amcası Ebû Tâlib tarafından büyütülmüştür.',
+    keyPoints: [
+      'Doğumundan önce babasını kaybettiği için yetim, 6 yaşında annesini kaybettiği için öksüz kaldı.',
+      'Arap geleneğine göre sağlıklı büyümesi için sütannesi Halime’nin yanında yaklaşık 4 yıl kaldı.',
+      'Dedesi Abdülmuttalib’in vefatından sonra amcası Ebû Tâlib’in himayesinde büyüdü.',
+      'Çocukluğunda çobanlık yapmış, gençliğinde amcasıyla ticaret yolculuklarına katılarak çalışkanlığıyla tanınmıştır.'
+    ],
+    reference: 'Duhâ suresi, 6. ayet: "Seni yetim bulup barındırmadı mı?"'
+  },
+  {
+    id: 'emin-hilfulfudul',
+    unitId: 4,
+    term: 'Muhammedü’l-Emîn, Hılfü’l-Fudûl ve Kâbe Hakemliği',
+    subtitle: 'Güvenilirlik, adalet ve barışseverlik',
+    definition:
+      'Hz. Muhammed (s.a.v.) gençliğinde dürüstlüğü ve güvenilirliği sebebiyle "Muhammedü’l-Emîn" (güvenilir Muhammed) olarak anılmıştır. Mazlumları korumak için kurulan Hılfü’l-Fudûl cemiyetine katılmış ve Kâbe hakemliğiyle büyük bir çatışmayı önlemiştir.',
+    keyPoints: [
+      'Hılfü’l-Fudûl (Erdemliler Topluluğu), Mekke’de haksızlığa uğrayanların hakkını savunmak için kurulmuştur.',
+      'Hz. Muhammed (s.a.v.), Kâbe’nin onarımında Hacerülesved taşının yerine konulması anlaşmazlığını adaletli çözümüyle sonlandırmıştır.',
+      'Hz. Hatice (r.a.) ile dürüst ticaret yapmasının ardından evlenmiş, örnek bir aile yuvası kurmuştur.',
+      'Peygamberliğinden önce de putlara tapmamış, kötü alışkanlıklardan uzak durmuştur.'
+    ],
+    reference: 'Hz. Muhammed (s.a.v.), peygamberlikten sonra bile Hılfü’l-Fudûl’e tekrar çağrılsa katılacağını söylemiştir.'
+  },
+  {
+    id: 'fil-suresi',
+    unitId: 4,
+    term: 'Fil Suresi ve Anlamı',
+    subtitle: 'Kâbe’yi koruyan ilahî kudret',
+    definition:
+      'Fil suresi, Kur’an-ı Kerim’in 105. suresidir ve 5 ayetten oluşur. Yemen valisi Ebrehe’nin fillerden oluşan ordusuyla Kâbe’yi yıkmaya gelmesini ve Allah’ın (c.c.) Kâbe’yi Ebâbîl kuşlarıyla korumasını anlatır.',
+    keyPoints: [
+      'Fil Vakası, Hz. Muhammed’in (s.a.v.) doğduğu 571 yılında gerçekleşmiştir.',
+      'Ebrehe, Kâbe’ye olan ilgiyi azaltmak için yaptırdığı kiliseye yönlendirme başarısız olunca Kâbe’ye saldırmıştır.',
+      'Ebâbîl kuşlarının attığı pişmiş çamurdan taşlarla fil ordusu yenilmiş, ekin sapı gibi darmadağın olmuştur.',
+      'Bu sure, kibir ve zulmün karşısında Allah’ın kudretinin her şeyden üstün olduğunu hatırlatır.'
+    ],
+    reference: 'Fil suresi, 1. ayet: "Rabbinin fil sahiplerine neler ettiğini görmedin mi?"'
+  },
+
+  // 5. ÜNİTE: KÜLTÜRÜMÜZDEKİ DİNÎ MOTİFLER
+  {
+    id: 'kultur-gelenek',
+    unitId: 5,
+    term: 'Kültürümüzdeki Dinî Motifler ve Gelenekler',
+    subtitle: 'Dilimizde, bayramlarımızda ve günlük yaşamda din',
+    definition:
+      'Din, toplumun diline, geleneklerine, mimarisine, edebiyatına ve sanatına derin biçimde yansır. Selamlaşma ifadeleri, dua cümleleri, bayramlaşma, asker uğurlama, taziye ve kandil gelenekleri kültürümüzdeki başlıca dinî motiflerdir.',
+    keyPoints: [
+      'Selamün aleyküm, maşallah, inşallah, Allah razı olsun ve geçmiş olsun gibi ifadeler dilimizdeki dinî motiflerdendir.',
+      'Ramazan ve Kurban bayramları; ziyaret, büyüklerin elini öpme, küslükleri bitirme ve yardımlaşma vesilesidir.',
+      'Sünnet düğünleri, bebek doğunca ezan-kamet okuma, mevlit okutma ve taziye ziyaretleri yaygın geleneklerimizdendir.',
+      'Bu motifler toplumsal hafızamızı canlı tutar, birlik ve beraberlik duygusunu pekiştirir.'
+    ],
+    reference: 'Kültür ve din birbirini besler; İslam inancı Türk kültürünün nezaket ve paylaşma anlayışıyla bütünleşmiştir.'
+  },
+  {
+    id: 'ezan-salavat-mahya',
+    unitId: 5,
+    term: 'Ezan, Kamet, Salavat ve Mahya',
+    subtitle: 'Camilerimizin sesi ve ışıklı geleneği',
+    definition:
+      'Ezan, namaz vaktinin girdiğini duyuran çağrı; kamet ise farz namaza başlanacağını bildiren çağrıdır. Salavat, Hz. Muhammed’e (s.a.v.) dua ve saygı ifadesi; mahya ise Ramazan’da cami minareleri arasına asılan ışıklı yazılardır.',
+    keyPoints: [
+      'Ezan ilk kez Hz. Bilâl-i Habeşî (r.a.) tarafından okunmuştur; tevhid ve namaza davet mesajı taşır.',
+      'Salavat getirmek (Allahümme salli alâ Muhammed) Peygamberimize olan sevgi ve bağlılığın ifadesidir.',
+      'Mahya geleneği Osmanlı döneminden günümüze ulaşan özgün bir Ramazan kültürüdür.',
+      'Minare, kubbe, şadırvan ve mihrap da dinî mimarimizin temel unsurları arasındadır.'
+    ],
+    reference: 'Ahzâb suresi, 56. ayet: "Ey iman edenler! Ona (Peygamber’e) salât edin ve içtenlikle selâm verin."'
+  },
+  {
+    id: 'mevlit-edebiyat',
+    unitId: 5,
+    term: 'Mevlit, Naat ve Dinî Edebiyat',
+    subtitle: 'Peygamber sevgisinin sözle ifadesi',
+    definition:
+      'Mevlit, Hz. Muhammed’in (s.a.v.) doğumunu, hayatını ve üstün ahlakını anlatan şiir türü ve bu vesileyle yapılan programlardır. Edebiyatımızda Allah’a yakarış içeren eserlere münacat, Peygamberimizi öven şiirlere ise naat denir.',
+    keyPoints: [
+      'Süleyman Çelebi’nin yazdığı "Vesîletü’n-Necât" kültürümüzde en çok bilinen Mevlit eseridir.',
+      'Naatlar Hz. Muhammed’e (s.a.v.) duyulan sevgi, özlem ve saygıyı dile getirir.',
+      'Yunus Emre, Mevlânâ ve Hacı Bektaş-ı Velî gibi gönül erleri Türkçe şiirleriyle sevgi, hoşgörü ve ahlakı yaymıştır.',
+      'Atasözleri ve deyimlerimizde de sabır, kanaat, komşuluk ve dürüstlük gibi dinî-ahlaki değerler yer alır.'
+    ],
+    reference: 'Süleyman Çelebi, Vesîletü’n-Necât: "Allah adın zikredelim evvelâ / Vâcib oldur cümle işte her kulâ."'
+  },
+  {
+    id: 'ilahi-musiki',
+    unitId: 5,
+    term: 'İlahi, Ezgi ve Dinî Musiki',
+    subtitle: 'Gönülleri yumuşatan sanat ve nağmeler',
+    definition:
+      'İlahi, Allah’ı (c.c.) övmek, O’na dua etmek ve dinî-ahlaki öğütler vermek amacıyla bestelenen şiir ve ezgi türüdür. Türk din musikisi; cami ve tekke musikisi olarak zengin bir kültürel miras oluşturmuştur.',
+    keyPoints: [
+      'İlahiler cami, kandil, mevlit ve bayram programlarında birlik ve manevi huzur duygusunu artırır.',
+      'Ney, ud ve bendir gibi enstrümanlar Türk tasavvuf musikisinde önemli yer tutar.',
+      'Ezan, sala, kamet ve Kur’an tilavetinin güzel ses ve makamla okunması cami musikisinin örnekleridir.',
+      'Dinî musiki, sanat yoluyla sevgi, merhamet, sabır ve şükür gibi değerleri nesilden nesile aktarır.'
+    ],
+    reference: 'Yunus Emre’nin ilahileri asırlardır kültürümüzde Allah ve insan sevgisinin en güçlü seslerinden olmuştur.'
   }
 ];
 
