@@ -1,4 +1,4 @@
-name: Deploy DKAB PWA to GitHub Pages
+name: Deploy 6. Sınıf Hazırlık PWA to GitHub Pages
 
 on:
   push:

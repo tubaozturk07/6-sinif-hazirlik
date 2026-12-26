@@ -14,8 +14,10 @@ import {
   X
 } from 'lucide-react';
 import { UNITS } from '../data/concepts.js';
+import { SCENARIO_SUBJECTS } from '../data/subjectsRegistry.js';
+import SubjectConceptsPanel from './SubjectConceptsPanel.jsx';
 
-const PRESET_COUNTS = [5, 10, 15, 20, 25, 30, 50, 65];
+const PRESET_COUNTS = [5, 10, 15, 20, 25, 30, 50, 65, 100];
 
 function formatShortDate(iso) {
   if (!iso) return '';
@@ -36,9 +38,13 @@ export default function HomeView({
   progressMap,
   totalQuestions,
   onStartQuiz,
+  onStartSubjectMcq,
   onOpenLastAnalysis,
-  onOpenHistory
+  onOpenHistory,
+  onOpenScenarios
 }) {
+  const [activeSubjectId, setActiveSubjectId] = useState('dkab');
+  const [dkabMcqMode, setDkabMcqMode] = useState(false);
   const [selectedUnitId, setSelectedUnitId] = useState(0); // 0 = Tümü
   const [searchQuery, setSearchQuery] = useState('');
   const [expandedId, setExpandedId] = useState(null);
@@ -84,10 +90,10 @@ export default function HomeView({
   );
 
   const maxAvailable = selectedConcept
-    ? questionCounts[selectedConcept.id] || 65
-    : 65;
+    ? questionCounts[selectedConcept.id] || 0
+    : 0;
 
-  const clampedCount = Math.max(1, Math.min(questionCount, maxAvailable));
+  const clampedCount = maxAvailable > 0 ? Math.max(1, Math.min(questionCount, maxAvailable)) : 0;
 
   const handleSelectConcept = (conceptId) => {
     if (selectedConceptId === conceptId) {
@@ -95,8 +101,8 @@ export default function HomeView({
       return;
     }
     setSelectedConceptId(conceptId);
-    const available = questionCounts[conceptId] || 65;
-    if (questionCount > available) {
+    const available = questionCounts[conceptId] || 0;
+    if (available > 0 && questionCount > available) {
       setQuestionCount(available);
     }
   };
@@ -115,23 +121,52 @@ export default function HomeView({
     onStartQuiz(selectedConcept.id, clampedCount);
   };
 
+  const activeSubject =
+    SCENARIO_SUBJECTS.find((s) => s.id === activeSubjectId) || SCENARIO_SUBJECTS[0];
+
   return (
     <div className="home-view">
-      {/* Üst Özet İstatistik Kartları */}
+      {/* Üst Ders Seçimi */}
       <section className="hero-panel" aria-label="Genel özet">
         <div className="hero-copy">
           <div className="hero-eyebrow">
             <Sparkles size={14} />
-            <span>TYMM 6. Sınıf · Din Kültürü ve Ahlak Bilgisi</span>
+            <span>6. Sınıf Hazırlık · Tüm Dersler</span>
           </div>
-          <h1 className="hero-title">Kavramları Öğren, Rastgele Sorularla Pekiştir</h1>
+          <h1 className="hero-title">
+            {activeSubject.name} · Konu ve Kavram Rehberi
+          </h1>
           <p className="hero-subtitle">
-            İstediğin kavramı seç, açıklamasını incele, çözeceğin soru sayısını belirle ve anında
-            açıklamalı geri dönütle derslere ve sınavlara hazırlan.
+            İstediğin ünite ve öğrenme çıktısını incele, önemli kavramları tekrar et ve tek tıkla bu
+            dersin MEB yazılı senaryolarına geç.
           </p>
         </div>
 
-        <div className="stats-grid">
+        <div className="subject-tabs" role="tablist" aria-label="Ders seçimi">
+          {SCENARIO_SUBJECTS.map((subj) => (
+            <button
+              key={subj.id}
+              type="button"
+              role="tab"
+              aria-selected={subj.id === activeSubjectId}
+              className={`subject-tab ${
+                subj.id === activeSubjectId ? 'subject-tab-active' : ''
+              }`}
+              onClick={() => {
+                setActiveSubjectId(subj.id);
+                setDkabMcqMode(false);
+              }}
+            >
+              <strong>{subj.shortName}</strong>
+              <small>
+                {Object.keys(subj.outcomeBank || {}).length} Konu
+              </small>
+            </button>
+          ))}
+        </div>
+
+        {activeSubjectId === 'dkab' && dkabMcqMode && (
+          <div className="stats-grid">
           <div className="stat-card">
             <div className="stat-icon stat-icon-teal" aria-hidden="true">
               <Layers size={18} />
@@ -172,8 +207,20 @@ export default function HomeView({
             </div>
           </div>
         </div>
+        )}
       </section>
 
+      {activeSubjectId === 'dkab' && dkabMcqMode ? (
+        <>
+          <div className="dkab-mode-back">
+            <button
+              type="button"
+              className="btn btn-secondary btn-sm"
+              onClick={() => setDkabMcqMode(false)}
+            >
+              ← Konu ve Kavram Görünümüne Dön
+            </button>
+          </div>
       {/* Arama ve Ünite Filtreleri */}
       <section className="filter-bar" aria-label="Filtreler">
         <div className="search-box">
@@ -460,6 +507,26 @@ export default function HomeView({
             </div>
           </div>
         </div>
+      )}
+        </>
+      ) : (
+        <SubjectConceptsPanel
+          key={activeSubject.id}
+          subject={activeSubject}
+          onOpenScenarios={(subjectId) => {
+            if (onOpenScenarios) onOpenScenarios(subjectId);
+          }}
+          onOpenMcqMode={
+            activeSubject.id === 'dkab'
+              ? () => setDkabMcqMode(true)
+              : () => onStartSubjectMcq && onStartSubjectMcq(activeSubject)
+          }
+          mcqCount={
+            activeSubject.id === 'dkab'
+              ? totalQuestions
+              : activeSubject.mcqQuestions?.length || 0
+          }
+        />
       )}
     </div>
   );

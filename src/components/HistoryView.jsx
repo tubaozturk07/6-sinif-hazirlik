@@ -75,7 +75,7 @@ export default function HistoryView({
       const dateStr = new Date().toISOString().slice(0, 10);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `dkab-6-yedek-${dateStr}.json`;
+      a.download = `6-sinif-hazirlik-yedek-${dateStr}.json`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);

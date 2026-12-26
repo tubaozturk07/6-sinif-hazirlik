@@ -1,9 +1,9 @@
 {
-  "name": "dkab-6-tymm",
+  "name": "6-sinif-hazirlik",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "TYMM 6. Sınıf Din Kültürü ve Ahlak Bilgisi kavram ve soru bankası PWA uygulaması",
+  "description": "6. Sınıf Hazırlık — kavram ve soru bankası PWA uygulaması",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

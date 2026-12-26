@@ -1,7 +1,7 @@
 const DB_NAME = 'dkab6-tymm-db';
 const DB_VERSION = 1;
 const SEED_VERSION_KEY = 'dkab6_seed_version';
-export const CURRENT_SEED_VERSION = '2026.2';
+export const CURRENT_SEED_VERSION = '2026.3';
 
 function openDB() {
   return new Promise((resolve, reject) => {

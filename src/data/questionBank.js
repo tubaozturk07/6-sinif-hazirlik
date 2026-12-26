@@ -18,8 +18,9 @@ import kulturGelenek from './questions/kultur-gelenek.js';
 import ezanSalavatMahya from './questions/ezan-salavat-mahya.js';
 import mevlitEdebiyat from './questions/mevlit-edebiyat.js';
 import ilahiMusiki from './questions/ilahi-musiki.js';
+import { EXTRA_QUESTIONS_BY_CONCEPT } from './questions/extra-tymm-questions.js';
 
-export const QUESTIONS_BY_CONCEPT = {
+const BASE_QUESTIONS_BY_CONCEPT = {
   'nubuvvet-risalet': nubuvvetRisalet,
   'vahiy-teblig': vahiyTeblig,
   'ilahi-kitaplar': ilahiKitaplar,
@@ -41,5 +42,12 @@ export const QUESTIONS_BY_CONCEPT = {
   'mevlit-edebiyat': mevlitEdebiyat,
   'ilahi-musiki': ilahiMusiki
 };
+
+export const QUESTIONS_BY_CONCEPT = Object.fromEntries(
+  Object.entries(BASE_QUESTIONS_BY_CONCEPT).map(([conceptId, list]) => [
+    conceptId,
+    [...list, ...(EXTRA_QUESTIONS_BY_CONCEPT[conceptId] || [])]
+  ])
+);
 
 export const ALL_QUESTIONS = Object.values(QUESTIONS_BY_CONCEPT).flat();

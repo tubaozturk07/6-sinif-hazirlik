@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useState } from 'react';
-import { BookMarked, History, Home } from 'lucide-react';
+import { BookMarked, BookOpenText, ClipboardList, History, Home } from 'lucide-react';
 import { CONCEPTS, getConceptById } from './data/concepts.js';
 import { ALL_QUESTIONS } from './data/questionBank.js';
 import {
@@ -18,6 +18,10 @@ import HomeView from './components/HomeView.jsx';
 import QuizView from './components/QuizView.jsx';
 import AnalysisView from './components/AnalysisView.jsx';
 import HistoryView from './components/HistoryView.jsx';
+import ScenariosView from './components/ScenariosView.jsx';
+import ScenarioPracticeView from './components/ScenarioPracticeView.jsx';
+import SummariesView from './components/SummariesView.jsx';
+import ScrollToTopButton from './components/ScrollToTopButton.jsx';
 import InstallPrompt from './components/InstallPrompt.jsx';
 
 function shuffleArray(arr) {
@@ -40,7 +44,7 @@ export default function App() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
-  const [view, setView] = useState('home'); // 'home' | 'quiz' | 'analysis' | 'history'
+  const [view, setView] = useState('home'); // 'home' | 'quiz' | 'analysis' | 'history' | 'scenarios' | 'scenario-practice' | 'summaries'
   const [concepts, setConcepts] = useState(CONCEPTS);
   const [questionCounts, setQuestionCounts] = useState({});
   const [totalQuestions, setTotalQuestions] = useState(ALL_QUESTIONS.length);
@@ -53,6 +57,10 @@ export default function App() {
 
   // Active analysis state
   const [activeSession, setActiveSession] = useState(null);
+
+  // Active written exam scenario state
+  const [activeScenarioInfo, setActiveScenarioInfo] = useState(null);
+  const [scenarioInitialSubjectId, setScenarioInitialSubjectId] = useState('dkab');
 
   const refreshUserState = useCallback(async () => {
     const [nextProgress, nextSessions] = await Promise.all([
@@ -105,6 +113,22 @@ export default function App() {
     return () => {
       cancelled = true;
     };
+  }, []);
+
+  const handleStartSubjectMcq = useCallback((subject) => {
+    const pool = subject?.mcqQuestions || [];
+    if (pool.length === 0) return;
+    const count = Math.min(15, pool.length);
+    const picked = shuffleArray(pool).slice(0, count);
+    setActiveConcept({
+      id: `subject-${subject.id}`,
+      unitId: 0,
+      term: `${subject.name} · Çoktan Seçmeli Test`,
+      subtitle: `${count} rastgele soru (${pool.length} soruluk havuzdan)`
+    });
+    setActiveQuestions(picked);
+    setView('quiz');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
   const handleStartQuiz = useCallback(async (conceptId, requestedCount) => {
@@ -211,6 +235,25 @@ export default function App() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
+  const goScenarios = useCallback((subjectId) => {
+    if (typeof subjectId === 'string') {
+      setScenarioInitialSubjectId(subjectId);
+    }
+    setView('scenarios');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
+
+  const goSummaries = useCallback(() => {
+    setView('summaries');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
+
+  const handleStartScenario = useCallback((subject, period, scenario, filterType = 'all') => {
+    setActiveScenarioInfo({ subject, period, scenario, filterType });
+    setView('scenario-practice');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
+
   if (loading) {
     return (
       <div className="app-loading">
@@ -246,7 +289,7 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      {view !== 'quiz' && (
+      {view !== 'quiz' && view !== 'scenario-practice' && (
         <header className="app-header">
           <div className="app-header-inner">
             <button type="button" className="brand-btn" onClick={goHome}>
@@ -254,8 +297,8 @@ export default function App() {
                 <BookMarked size={20} />
               </span>
               <span className="brand-text">
-                <strong>DKAB 6</strong>
-                <small>TYMM · 6. Sınıf</small>
+                <strong>6. Sınıf Hazırlık</strong>
+                <small>Kavram & Soru Bankası</small>
               </span>
             </button>
 
@@ -267,6 +310,22 @@ export default function App() {
               >
                 <Home size={16} />
                 <span>Kavramlar</span>
+              </button>
+              <button
+                type="button"
+                className={`nav-btn ${view === 'scenarios' ? 'nav-btn-active' : ''}`}
+                onClick={goScenarios}
+              >
+                <ClipboardList size={16} />
+                <span>Senaryolar</span>
+              </button>
+              <button
+                type="button"
+                className={`nav-btn ${view === 'summaries' ? 'nav-btn-active' : ''}`}
+                onClick={goSummaries}
+              >
+                <BookOpenText size={16} />
+                <span>Özetler</span>
               </button>
               <button
                 type="button"
@@ -282,8 +341,8 @@ export default function App() {
         </header>
       )}
 
-      <main className={`app-main ${view === 'quiz' ? 'app-main-quiz' : ''}`}>
-        {view !== 'quiz' && <InstallPrompt />}
+      <main className={`app-main ${view === 'quiz' || view === 'scenario-practice' ? 'app-main-quiz' : ''}`}>
+        {view !== 'quiz' && view !== 'scenario-practice' && <InstallPrompt />}
 
         {view === 'home' && (
           <HomeView
@@ -292,8 +351,10 @@ export default function App() {
             progressMap={progressMap}
             totalQuestions={totalQuestions}
             onStartQuiz={handleStartQuiz}
+            onStartSubjectMcq={handleStartSubjectMcq}
             onOpenLastAnalysis={handleOpenLastAnalysis}
             onOpenHistory={goHistory}
+            onOpenScenarios={goScenarios}
           />
         )}
 
@@ -327,7 +388,28 @@ export default function App() {
             onBack={goHome}
           />
         )}
+
+        {view === 'summaries' && <SummariesView />}
+
+        {view === 'scenarios' && (
+          <ScenariosView
+            key={scenarioInitialSubjectId}
+            initialSubjectId={scenarioInitialSubjectId}
+            onStartScenario={handleStartScenario}
+          />
+        )}
+
+        {view === 'scenario-practice' && activeScenarioInfo && (
+          <ScenarioPracticeView
+            subject={activeScenarioInfo.subject}
+            period={activeScenarioInfo.period}
+            scenario={activeScenarioInfo.scenario}
+            filterType={activeScenarioInfo.filterType}
+            onBack={goScenarios}
+          />
+        )}
       </main>
+      <ScrollToTopButton />
     </div>
   );
 }

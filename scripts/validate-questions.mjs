@@ -30,7 +30,7 @@ const EXPECTED_CONCEPTS = [
 ];
 
 const VALID_DIFFICULTIES = new Set(['kolay', 'orta', 'zor']);
-const EXPECTED_COUNT = 65;
+const MIN_EXPECTED_COUNT = 65;
 
 let hasError = false;
 let totalQuestions = 0;
@@ -72,8 +72,8 @@ for (const conceptId of EXPECTED_CONCEPTS) {
     continue;
   }
 
-  if (questions.length !== EXPECTED_COUNT) {
-    errors.push(`Soru sayısı ${questions.length} (beklenen: ${EXPECTED_COUNT})`);
+  if (questions.length < MIN_EXPECTED_COUNT) {
+    errors.push(`Soru sayısı ${questions.length} (en az beklenen: ${MIN_EXPECTED_COUNT})`);
   }
 
   const localIds = new Set();
@@ -154,11 +154,11 @@ for (const conceptId of EXPECTED_CONCEPTS) {
     }
   });
 
-  // Check answerIndex balance (allow reasonable tolerance, e.g., min 5, max 25 in 50 questions)
-  if (questions.length === EXPECTED_COUNT) {
-    const minCount = Math.min(...answerDist);
-    const maxCount = Math.max(...answerDist);
-    if (minCount < 5 || maxCount > 25) {
+  // Check answerIndex balance proportionally for any question count >= MIN_EXPECTED_COUNT
+  if (questions.length >= MIN_EXPECTED_COUNT) {
+    const minRatio = Math.min(...answerDist) / questions.length;
+    const maxRatio = Math.max(...answerDist) / questions.length;
+    if (minRatio < 0.08 || maxRatio > 0.4) {
       errors.push(`answerIndex dağılımı dengesiz: [${answerDist.join(', ')}]`);
     }
   }
