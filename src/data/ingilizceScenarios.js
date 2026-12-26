@@ -11,7 +11,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Reading',
         prompt: 'Read: "On Mondays, our school starts at 8:30. We sing the national anthem in the school garden and then go to our classrooms." What happens before going to the classrooms?',
-        sampleAnswer: 'Students sing the national anthem in the school garden.',
+        sampleAnswer: 'Students sing the national anthem in the school garden.\nTürkçesi: Öğrenciler okul bahçesinde İstiklal Marşı’nı okur.',
         keyPoints: ['Singing the national anthem in the school garden']
       }
     ],
@@ -40,7 +40,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Reading',
         prompt: 'Read: "Selin is the class president. She keeps the classroom tidy and helps new students." Write two of Selin’s responsibilities.',
-        sampleAnswer: '1) She keeps the classroom tidy. 2) She helps new students.',
+        sampleAnswer: '1) She keeps the classroom tidy. 2) She helps new students.\nTürkçesi: 1) Sınıfı düzenli tutar. 2) Yeni öğrencilere yardım eder.',
         keyPoints: ['Keep the classroom tidy', 'Help new students']
       }
     ],
@@ -69,7 +69,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Vocabulary',
         prompt: 'Write the English names of three school celebrations or national days in Türkiye.',
-        sampleAnswer: 'Republic Day (29th October), National Sovereignty and Children’s Day (23rd April), Victory Day (30th August).',
+        sampleAnswer: 'Republic Day (29th October), National Sovereignty and Children’s Day (23rd April), Victory Day (30th August).\nTürkçesi: Cumhuriyet Bayramı (29 Ekim), Ulusal Egemenlik ve Çocuk Bayramı (23 Nisan), Zafer Bayramı (30 Ağustos).',
         keyPoints: ['3 correct national day names in English']
       }
     ],
@@ -98,7 +98,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Grammar',
         prompt: 'Rewrite the sentence for "she": "I always arrive at school on time."',
-        sampleAnswer: 'She always arrives at school on time.',
+        sampleAnswer: 'She always arrives at school on time.\nTürkçesi: O, okula her zaman vaktinde gelir.',
         keyPoints: ['Adding -s to arrive → arrives']
       }
     ],
@@ -127,7 +127,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Writing',
         prompt: 'Write 2 simple sentences about your school routine using "In the morning" and "After school".',
-        sampleAnswer: 'In the morning, I go to school by bus and attend my classes. After school, I do my homework and read a book.',
+        sampleAnswer: 'In the morning, I go to school by bus and attend my classes. After school, I do my homework and read a book.\nTürkçesi: Sabahları okula otobüsle gider ve derslerime katılırım. Okuldan sonra ödevimi yapar ve kitap okurum.',
         keyPoints: ['Correct use of both time phrases']
       }
     ],
@@ -156,7 +156,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Writing',
         prompt: 'Write 3 sentences describing your favourite school day and why you like it.',
-        sampleAnswer: 'My favourite school day is Wednesday. We have Art and P.E. lessons on that day. I love painting and playing basketball with my friends.',
+        sampleAnswer: 'My favourite school day is Wednesday. We have Art and P.E. lessons on that day. I love painting and playing basketball with my friends.\nTürkçesi: En sevdiğim okul günü çarşambadır. O gün Görsel Sanatlar ve Beden Eğitimi derslerimiz var. Arkadaşlarımla resim yapmayı ve basketbol oynamayı seviyorum.',
         keyPoints: ['Day named', 'Lessons/activities mentioned']
       }
     ],
@@ -185,7 +185,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Reading',
         prompt: 'Read: "There are 320 books in our school library, and our classroom is on the second floor." How many books are in the library?',
-        sampleAnswer: 'There are 320 (three hundred and twenty) books in the library.',
+        sampleAnswer: 'There are 320 (three hundred and twenty) books in the library.\nTürkçesi: Kütüphanede 320 (üç yüz yirmi) kitap var.',
         keyPoints: ['320 / three hundred and twenty']
       }
     ],
@@ -214,7 +214,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Reading',
         prompt: 'Read: "Ali studies English every Tuesday and Thursday for forty minutes." On which days does Ali study English?',
-        sampleAnswer: 'He studies English on Tuesdays and Thursdays.',
+        sampleAnswer: 'He studies English on Tuesdays and Thursdays.\nTürkçesi: Salı ve perşembe günleri İngilizce çalışır.',
         keyPoints: ['Tuesday and Thursday']
       }
     ],
@@ -243,7 +243,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Vocabulary',
         prompt: 'Write the ordinal numbers in English: 1st, 5th, 12th, 20th.',
-        sampleAnswer: '1st: first, 5th: fifth, 12th: twelfth, 20th: twentieth.',
+        sampleAnswer: '1st: first, 5th: fifth, 12th: twelfth, 20th: twentieth.\nTürkçesi: 1. = birinci (first), 5. = beşinci (fifth), 12. = on ikinci (twelfth), 20. = yirminci (twentieth).',
         keyPoints: ['first, fifth, twelfth, twentieth']
       }
     ],
@@ -272,7 +272,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Grammar',
         prompt: 'Make a negative sentence: "Ece plays computer games every evening."',
-        sampleAnswer: 'Ece doesn’t play computer games every evening.',
+        sampleAnswer: 'Ece doesn’t play computer games every evening.\nTürkçesi: Ece her akşam bilgisayar oyunu oynamaz.',
         keyPoints: ['doesn’t + play (base verb)']
       }
     ],
@@ -301,7 +301,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Writing',
         prompt: 'Write 2 sentences about what you are doing in class right now (Present Continuous).',
-        sampleAnswer: 'I am listening to my teacher carefully. My classmates are taking notes in their notebooks.',
+        sampleAnswer: 'I am listening to my teacher carefully. My classmates are taking notes in their notebooks.\nTürkçesi: Öğretmenimi dikkatle dinliyorum. Sınıf arkadaşlarım defterlerine not alıyorlar.',
         keyPoints: ['am/is/are + V-ing']
       }
     ],
@@ -330,7 +330,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Writing',
         prompt: 'Write 3 sentences giving advice to a friend who wants to be a successful student.',
-        sampleAnswer: 'You should study every day. You should listen carefully during lessons. You shouldn’t leave your homework to the last day.',
+        sampleAnswer: 'You should study every day. You should listen carefully during lessons. You shouldn’t leave your homework to the last day.\nTürkçesi: Her gün ders çalışmalısın. Derslerde dikkatle dinlemelisin. Ödevlerini son güne bırakmamalısın.',
         keyPoints: ['Use of should / shouldn’t']
       }
     ],
@@ -359,7 +359,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Reading',
         prompt: 'Read: "Emre is tall and slim. He has short brown hair. He is very friendly and honest." Write two words about his personality.',
-        sampleAnswer: 'Friendly and honest.',
+        sampleAnswer: 'Friendly and honest.\nTürkçesi: Arkadaş canlısı ve dürüst.',
         keyPoints: ['friendly', 'honest']
       }
     ],
@@ -388,7 +388,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Reading',
         prompt: 'What is the difference between the questions "What does she look like?" and "What is she like?"',
-        sampleAnswer: '"What does she look like?" asks about physical appearance (tall, blonde, etc.). "What is she like?" asks about personality (kind, helpful, etc.).',
+        sampleAnswer: '"What does she look like?" asks about physical appearance (tall, blonde, etc.). "What is she like?" asks about personality (kind, helpful, etc.).\nTürkçesi: "What does she look like?" dış görünüşü sorar (uzun, sarışın vb.). "What is she like?" kişilik özelliklerini sorar (nazik, yardımsever vb.).',
         keyPoints: ['look like = appearance', 'be like = personality']
       }
     ],
@@ -417,7 +417,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Vocabulary',
         prompt: 'Write the opposites of these words: tall, generous, polite, hardworking.',
-        sampleAnswer: 'tall ↔ short, generous ↔ stingy/selfish, polite ↔ rude, hardworking ↔ lazy.',
+        sampleAnswer: 'tall ↔ short, generous ↔ stingy/selfish, polite ↔ rude, hardworking ↔ lazy.\nTürkçesi: uzun ↔ kısa, cömert ↔ cimri/bencil, kibar ↔ kaba, çalışkan ↔ tembel.',
         keyPoints: ['short, selfish/stingy, rude, lazy']
       }
     ],
@@ -446,7 +446,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Grammar',
         prompt: 'Make a comparative sentence using "tall": Burak (165 cm) / Can (155 cm).',
-        sampleAnswer: 'Burak is taller than Can.',
+        sampleAnswer: 'Burak is taller than Can.\nTürkçesi: Burak, Can’dan daha uzundur.',
         keyPoints: ['taller than']
       }
     ],
@@ -475,7 +475,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Writing',
         prompt: 'Write 2 sentences introducing your best friend (one about appearance, one about personality).',
-        sampleAnswer: 'My best friend is Zeynep; she has long straight hair and brown eyes. She is very cheerful and honest.',
+        sampleAnswer: 'My best friend is Zeynep; she has long straight hair and brown eyes. She is very cheerful and honest.\nTürkçesi: En iyi arkadaşım Zeynep; uzun düz saçlı ve kahverengi gözlüdür. Çok neşeli ve dürüsttür.',
         keyPoints: ['1 appearance sentence', '1 personality sentence']
       }
     ],
@@ -504,7 +504,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Writing',
         prompt: 'Write 3 sentences describing yourself: your appearance, clothes you like, and your personality.',
-        sampleAnswer: 'I am medium height with short dark hair. I usually wear jeans and a T-shirt. I am friendly, punctual and helpful.',
+        sampleAnswer: 'I am medium height with short dark hair. I usually wear jeans and a T-shirt. I am friendly, punctual and helpful.\nTürkçesi: Orta boylu ve kısa koyu saçlıyım. Genellikle kot pantolon ve tişört giyerim. Arkadaş canlısı, dakik ve yardımseverim.',
         keyPoints: ['Appearance, clothes, personality']
       }
     ],
@@ -533,7 +533,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Vocabulary',
         prompt: 'Write three rooms in a house and one piece of furniture found in each room.',
-        sampleAnswer: 'In the living room there is a sofa. In the bedroom there is a bed. In the kitchen there is a fridge.',
+        sampleAnswer: 'In the living room there is a sofa. In the bedroom there is a bed. In the kitchen there is a fridge.\nTürkçesi: Oturma odasında bir kanepe var. Yatak odasında bir yatak var. Mutfakta bir buzdolabı var.',
         keyPoints: ['Living room / sofa', 'Bedroom / bed', 'Kitchen / fridge']
       }
     ],
@@ -568,7 +568,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Grammar',
         prompt: 'Write two sentences about where your family members work and what they do.',
-        sampleAnswer: 'My father works at a school. He is a teacher and he helps students learn.',
+        sampleAnswer: 'My father works at a school. He is a teacher and he helps students learn.\nTürkçesi: Babam bir okulda çalışıyor. O bir öğretmen ve öğrencilerin öğrenmesine yardım ediyor.',
         keyPoints: ['Simple present tense (-s)', 'Job + workplace']
       }
     ],
@@ -603,7 +603,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Comparison',
         prompt: 'Write one difference between city life and country (village) life in English.',
-        sampleAnswer: 'City life is busy and crowded, while country life is quiet and peaceful.',
+        sampleAnswer: 'City life is busy and crowded, while country life is quiet and peaceful.\nTürkçesi: Şehir hayatı yoğun ve kalabalıktır; kırsal (köy) hayatı ise sessiz ve huzurludur.',
         keyPoints: ['City: busy/crowded', 'Country: quiet/peaceful']
       }
     ],
@@ -638,7 +638,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Grammar',
         prompt: 'Make a comparative sentence comparing a city and a village using "noisy" or "quiet".',
-        sampleAnswer: 'A city is noisier than a village. A village is quieter than a city.',
+        sampleAnswer: 'A city is noisier than a village. A village is quieter than a city.\nTürkçesi: Şehir bir köyden daha gürültülüdür. Köy bir şehirden daha sessizdir.',
         keyPoints: ['Comparative adjective (-er than)', 'Accurate contrast']
       }
     ],
@@ -674,7 +674,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Reading',
         prompt: 'Read: "Mr. Demir is an architect. He designs buildings and bridges." What is Mr. Demir’s job and what does he do?',
-        sampleAnswer: 'He is an architect. He designs buildings and bridges.',
+        sampleAnswer: 'He is an architect. He designs buildings and bridges.\nTürkçesi: O bir mimardır. Binalar ve köprüler tasarlar.',
         keyPoints: ['architect', 'designs buildings and bridges']
       }
     ],
@@ -703,7 +703,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Writing',
         prompt: 'Write 2 sentences about a job you want to do in the future and why.',
-        sampleAnswer: 'I want to be a veterinarian in the future. I love animals and want to help them stay healthy.',
+        sampleAnswer: 'I want to be a veterinarian in the future. I love animals and want to help them stay healthy.\nTürkçesi: Gelecekte veteriner olmak istiyorum. Hayvanları seviyorum ve sağlıklı kalmalarına yardım etmek istiyorum.',
         keyPoints: ['Job named', 'Simple reason']
       }
     ],
@@ -732,7 +732,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Reading',
         prompt: 'Read: "Last summer, we went to Antalya. We swam in the sea and visited ancient cities." Write two activities they did.',
-        sampleAnswer: 'They swam in the sea and visited ancient cities.',
+        sampleAnswer: 'They swam in the sea and visited ancient cities.\nTürkçesi: Denizde yüzdüler ve antik kentleri ziyaret ettiler.',
         keyPoints: ['swam in the sea', 'visited ancient cities']
       }
     ],
@@ -761,7 +761,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Writing',
         prompt: 'Write 2 sentences about your last holiday using Past Simple Tense.',
-        sampleAnswer: 'Last summer I went to the seaside with my family. We stayed in a tent and picked fruit.',
+        sampleAnswer: 'Last summer I went to the seaside with my family. We stayed in a tent and picked fruit.\nTürkçesi: Geçen yaz ailemle deniz kenarına gittim. Çadırda kaldık ve meyve topladık.',
         keyPoints: ['Correct past tense verbs']
       }
     ],
@@ -790,7 +790,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Reading',
         prompt: 'Read: "I borrowed a novel from the library yesterday. It was on the table." Where was the novel?',
-        sampleAnswer: 'It was on the table.',
+        sampleAnswer: 'It was on the table.\nTürkçesi: Masanın üzerindeydi.',
         keyPoints: ['on the table']
       }
     ],
@@ -819,7 +819,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Writing',
         prompt: 'Write 2 sentences about a book you read recently and where you found it.',
-        sampleAnswer: 'I read an adventure book last week. I found it on the top shelf in the library.',
+        sampleAnswer: 'I read an adventure book last week. I found it on the top shelf in the library.\nTürkçesi: Geçen hafta bir macera kitabı okudum. Onu kütüphanedeki en üst rafta buldum.',
         keyPoints: ['Past tense + definite time']
       }
     ],
@@ -848,7 +848,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Writing',
         prompt: 'Write 2 sentences describing where objects are on your desk using "next to" and "on".',
-        sampleAnswer: 'My notebook is on the desk. My pencil case is next to the notebook.',
+        sampleAnswer: 'My notebook is on the desk. My pencil case is next to the notebook.\nTürkçesi: Defterim sıranın üzerinde. Kalem kutum defterin yanında.',
         keyPoints: ['Correct use of next to and on']
       }
     ],
@@ -877,7 +877,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Reading',
         prompt: 'Read: "We should recycle glass, paper and plastic. We shouldn’t throw rubbish on the ground." Write one thing we should do and one we shouldn’t do.',
-        sampleAnswer: 'We should recycle glass, paper and plastic. We shouldn’t throw rubbish on the ground.',
+        sampleAnswer: 'We should recycle glass, paper and plastic. We shouldn’t throw rubbish on the ground.\nTürkçesi: Cam, kâğıt ve plastiği geri dönüştürmeliyiz. Yere çöp atmamalıyız.',
         keyPoints: ['1 should + 1 shouldn’t']
       }
     ],
@@ -935,7 +935,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Writing',
         prompt: 'Write 2 simple sentences about how to protect our planet using "should" and "shouldn’t".',
-        sampleAnswer: 'We should use public transportation and recycle waste. We shouldn’t pollute the rivers and air.',
+        sampleAnswer: 'We should use public transportation and recycle waste. We shouldn’t pollute the rivers and air.\nTürkçesi: Toplu taşıma kullanmalı ve atıkları geri dönüştürmeliyiz. Nehirleri ve havayı kirletmemeliyiz.',
         keyPoints: ['1 should + 1 shouldn’t sentence']
       }
     ],
@@ -964,7 +964,7 @@ export const ENG_OUTCOME_BANK = {
       {
         styleTag: 'Reading',
         prompt: 'What are the basic steps of a school president election in English? Write at least three.',
-        sampleAnswer: '1) Choose a candidate / give a speech. 2) Vote in the ballot box. 3) Count the votes and announce the winner.',
+        sampleAnswer: '1) Choose a candidate / give a speech. 2) Vote in the ballot box. 3) Count the votes and announce the winner.\nTürkçesi: 1) Bir aday seç / konuşma yap. 2) Oy sandığında oy kullan. 3) Oyları say ve kazananı açıkla.',
         keyPoints: ['candidate / speech / vote / ballot box']
       }
     ],
