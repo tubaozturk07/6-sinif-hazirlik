@@ -3138,3 +3138,55 @@ input:focus-visible,
   background: var(--primary-hover);
   transform: translateY(-2px);
 }
+
+/* Mobil üst menü uyumluluğu */
+@media (max-width: 720px) {
+  .app-header-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    padding: 10px 12px;
+  }
+
+  .brand-btn {
+    width: fit-content;
+    max-width: 100%;
+  }
+
+  .header-nav {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    width: 100%;
+  }
+
+  .nav-btn {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    min-height: 50px;
+    padding: 7px 4px;
+    font-size: 0.72rem;
+    line-height: 1.15;
+    text-align: center;
+    position: relative;
+  }
+
+  .nav-btn span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+
+  .nav-badge {
+    position: absolute;
+    top: 4px;
+    right: 6px;
+    min-width: 16px;
+    height: 16px;
+    font-size: 0.65rem;
+    padding: 0 4px;
+  }
+}
