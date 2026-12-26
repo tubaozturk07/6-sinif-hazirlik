@@ -24,10 +24,10 @@ export const ENG_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: 'Library', right: 'A quiet place to read and borrow books' },
-      { left: 'Science lab', right: 'A room for doing experiments' },
+      { left: 'Library', right: 'A quiet place to read and borrow books (Kütüphane)' },
+      { left: 'Science lab', right: 'A room for doing experiments (Fen laboratuvarı)' },
       { left: 'National anthem', right: 'İstiklal Marşı' },
-      { left: 'School routine', right: 'Daily activities done at school' }
+      { left: 'School routine', right: 'Daily activities done at school (Okul rutini)' }
     ]
   },
 
@@ -82,10 +82,10 @@ export const ENG_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: '29th October', right: 'Republic Day' },
-      { left: '23rd April', right: 'Children’s Day' },
-      { left: '19th May', right: 'Youth and Sports Day' },
-      { left: '30th August', right: 'Victory Day' }
+      { left: '29th October', right: 'Republic Day (Cumhuriyet Bayramı)' },
+      { left: '23rd April', right: 'Children’s Day (Çocuk Bayramı)' },
+      { left: '19th May', right: 'Youth and Sports Day (Gençlik ve Spor Bayramı)' },
+      { left: '30th August', right: 'Victory Day (Zafer Bayramı)' }
     ]
   },
 
@@ -198,10 +198,10 @@ export const ENG_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: '100', right: 'one hundred' },
-      { left: '1st', right: 'first' },
-      { left: '2nd', right: 'second' },
-      { left: '3rd', right: 'third' }
+      { left: '100', right: 'one hundred (yüz)' },
+      { left: '1st', right: 'first (birinci)' },
+      { left: '2nd', right: 'second (ikinci)' },
+      { left: '3rd', right: 'third (üçüncü)' }
     ]
   },
 
@@ -256,10 +256,10 @@ export const ENG_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: '4th', right: 'fourth' },
-      { left: '10th', right: 'tenth' },
-      { left: '300', right: 'three hundred' },
-      { left: '500', right: 'five hundred' }
+      { left: '4th', right: 'fourth (dördüncü)' },
+      { left: '10th', right: 'tenth (onuncu)' },
+      { left: '300', right: 'three hundred (üç yüz)' },
+      { left: '500', right: 'five hundred (beş yüz)' }
     ]
   },
 
@@ -285,8 +285,8 @@ export const ENG_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: 'Do you...?', right: 'Yes, I do. / No, I don’t.' },
-      { left: 'Does he...?', right: 'Yes, he does. / No, he doesn’t.' },
+      { left: 'Do you...?', right: 'Yes, I do. / No, I don’t. (Yapar mısın? → Evet / Hayır)' },
+      { left: 'Does he...?', right: 'Yes, he does. / No, he doesn’t. (O yapar mı? → Evet / Hayır)' },
       { left: 'How often...?', right: 'Ne sıklıkla?' },
       { left: 'What time...?', right: 'Saat kaçta?' }
     ]
@@ -372,8 +372,8 @@ export const ENG_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: 'Physical appearance', right: 'Tall, slim, curly hair, blue eyes' },
-      { left: 'Personality', right: 'Honest, friendly, generous, polite' },
+      { left: 'Physical appearance', right: 'Tall, slim, curly hair, blue eyes (Dış görünüş)' },
+      { left: 'Personality', right: 'Honest, friendly, generous, polite (Kişilik özellikleri)' },
       { left: 'Generous', right: 'Cömert' },
       { left: 'Polite', right: 'Kibar, nazik' }
     ]
@@ -401,8 +401,8 @@ export const ENG_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: 'What does he look like?', right: 'He is tall with green eyes.' },
-      { left: 'What is he like?', right: 'He is kind and helpful.' },
+      { left: 'What does he look like?', right: 'He is tall with green eyes. (Dış görünüşü nasıldır?)' },
+      { left: 'What is he like?', right: 'He is kind and helpful. (Kişiliği nasıldır?)' },
       { left: 'Helpful', right: 'Yardımsever' },
       { left: 'Shy', right: 'Utangaç' }
     ]
@@ -459,10 +459,10 @@ export const ENG_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: 'Tall → comparative', right: 'taller than' },
-      { left: 'Short → comparative', right: 'shorter than' },
-      { left: 'Friendly → comparative', right: 'more friendly / friendlier than' },
-      { left: 'Good → comparative', right: 'better than' }
+      { left: 'Tall → comparative', right: 'taller than (daha uzun)' },
+      { left: 'Short → comparative', right: 'shorter than (daha kısa)' },
+      { left: 'Friendly → comparative', right: 'more friendly / friendlier than (daha arkadaş canlısı)' },
+      { left: 'Good → comparative', right: 'better than (daha iyi)' }
     ]
   },
 
@@ -687,10 +687,10 @@ export const ENG_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: 'Architect', right: 'Designs buildings' },
-      { left: 'Dentist', right: 'Looks after teeth' },
-      { left: 'Mechanic', right: 'Repairs cars' },
-      { left: 'Tailor', right: 'Sews and makes clothes' }
+      { left: 'Architect', right: 'Designs buildings (Mimar — bina tasarlar)' },
+      { left: 'Dentist', right: 'Looks after teeth (Diş hekimi — dişlere bakar)' },
+      { left: 'Mechanic', right: 'Repairs cars (Tamirci — araba onarır)' },
+      { left: 'Tailor', right: 'Sews and makes clothes (Terzi — kıyafet diker)' }
     ]
   },
 
@@ -716,10 +716,10 @@ export const ENG_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: 'in 2014', right: 'Before years' },
-      { left: 'on May 12', right: 'Before full dates/days' },
+      { left: 'in 2014', right: 'Before years (Yıllardan önce "in")' },
+      { left: 'on May 12', right: 'Before full dates/days (Gün ve tam tarihlerden önce "on")' },
       { left: 'Nurse', right: 'Hemşire' },
-      { left: 'Pilot', right: 'Flies planes' }
+      { left: 'Pilot', right: 'Flies planes (Pilot — uçak kullanır)' }
     ]
   },
 
@@ -745,10 +745,10 @@ export const ENG_OUTCOME_BANK = {
       }
     ],
     matchingPairs: [
-      { left: 'go → past', right: 'went' },
-      { left: 'swim → past', right: 'swam' },
-      { left: 'see → past', right: 'saw' },
-      { left: 'visit → past', right: 'visited' }
+      { left: 'go → past', right: 'went (gitti)' },
+      { left: 'swim → past', right: 'swam (yüzdü)' },
+      { left: 'see → past', right: 'saw (gördü)' },
+      { left: 'visit → past', right: 'visited (ziyaret etti)' }
     ]
   },
 
