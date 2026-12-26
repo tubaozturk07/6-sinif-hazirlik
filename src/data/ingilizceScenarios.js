@@ -667,7 +667,7 @@ export const ENG_OUTCOME_BANK = {
   // 2. DÖNEM (2025-2026 PDF — Destekleyici / Önceki Program)
   'E6.6.R1': {
     code: 'E6.6.R1',
-    unit: 'Occupations',
+    unit: 'Occupations (Önceki Program)',
     topic: 'Meslekler ve Tarihler',
     title: 'Understand familiar words and simple sentences about occupations and dates',
     openEnded: [
@@ -696,7 +696,7 @@ export const ENG_OUTCOME_BANK = {
 
   'E6.6.W1': {
     code: 'E6.6.W1',
-    unit: 'Occupations',
+    unit: 'Occupations (Önceki Program)',
     topic: 'Meslekler Hakkında Yazma',
     title: 'Produce a piece of writing about occupations and dates',
     openEnded: [
@@ -725,7 +725,7 @@ export const ENG_OUTCOME_BANK = {
 
   'E6.7.R1': {
     code: 'E6.7.R1',
-    unit: 'Holidays',
+    unit: 'Holidays (Önceki Program)',
     topic: 'Tatiller ve Geçmiş Etkinlikler',
     title: 'Understand short sentences about past holiday activities',
     openEnded: [
@@ -754,7 +754,7 @@ export const ENG_OUTCOME_BANK = {
 
   'E6.7.W1': {
     code: 'E6.7.W1',
-    unit: 'Holidays',
+    unit: 'Holidays (Önceki Program)',
     topic: 'Tatil Hakkında Yazma',
     title: 'Write short and simple pieces about holidays',
     openEnded: [
@@ -783,7 +783,7 @@ export const ENG_OUTCOME_BANK = {
 
   'E6.8.R1': {
     code: 'E6.8.R1',
-    unit: 'Bookworms',
+    unit: 'Bookworms (Önceki Program)',
     topic: 'Kitaplar ve Geçmiş Olaylar',
     title: 'Understand short sentences about past events with definite time',
     openEnded: [
@@ -812,7 +812,7 @@ export const ENG_OUTCOME_BANK = {
 
   'E6.8.W1': {
     code: 'E6.8.W1',
-    unit: 'Bookworms',
+    unit: 'Bookworms (Önceki Program)',
     topic: 'Belirli Zamanlı Geçmiş Yazma',
     title: 'Write about past events with definite time',
     openEnded: [
@@ -841,7 +841,7 @@ export const ENG_OUTCOME_BANK = {
 
   'E6.8.W2': {
     code: 'E6.8.W2',
-    unit: 'Bookworms',
+    unit: 'Bookworms (Önceki Program)',
     topic: 'Konum Bildirme (Prepositions)',
     title: 'Write about the locations of people and things',
     openEnded: [
@@ -870,7 +870,7 @@ export const ENG_OUTCOME_BANK = {
 
   'E6.9.R1': {
     code: 'E6.9.R1',
-    unit: 'Saving the Planet',
+    unit: 'Saving the Planet (Önceki Program)',
     topic: 'Çevreyi Koruma Metinleri',
     title: 'Understand texts about the protection of the environment',
     openEnded: [
@@ -899,7 +899,7 @@ export const ENG_OUTCOME_BANK = {
 
   'E6.9.R2': {
     code: 'E6.9.R2',
-    unit: 'Saving the Planet',
+    unit: 'Saving the Planet (Önceki Program)',
     topic: 'Kısa Yönergeleri Anlama',
     title: 'Follow short, simple written instructions',
     openEnded: [
@@ -928,7 +928,7 @@ export const ENG_OUTCOME_BANK = {
 
   'E6.9.W1': {
     code: 'E6.9.W1',
-    unit: 'Saving the Planet',
+    unit: 'Saving the Planet (Önceki Program)',
     topic: 'Çevre Koruma Yazısı',
     title: 'Write simple pieces about protecting the environment',
     openEnded: [
@@ -957,7 +957,7 @@ export const ENG_OUTCOME_BANK = {
 
   'E6.10.R1': {
     code: 'E6.10.R1',
-    unit: 'Democracy',
+    unit: 'Democracy (Önceki Program)',
     topic: 'Demokrasi Kavramları',
     title: 'Recognize familiar words and phrases related to democracy',
     openEnded: [

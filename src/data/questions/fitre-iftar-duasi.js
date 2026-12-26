@@ -168,7 +168,7 @@ export default [
     question: "Dört kişilik ve maddi durumu iyi olan bir aile Ramazan'da kimler için fitre verir?",
     options: ["Sadece aile reisi için (1 fitre)", "Sadece çocuklar için (2 fitre)", "Ailedeki tüm bireyler için (4 fitre)", "Sadece yaşlılar için"],
     answerIndex: 2,
-    explanation: "Nisap miktarı mala sahip olan aile reisi, hem kendisi hem de bakmakla yükümlü olduğu her bir aile ferdi için ayrı ayrı fitre verir."
+    explanation: "Maddi durumu yeterli olan aile reisi, kendisi ve bakmakla yükümlü olduğu her bir aile bireyi için ayrı ayrı fitre verir; böylece bayram sevinci paylaşılır."
   },
   {
     id: "fi-20",
@@ -418,9 +418,9 @@ export default [
     conceptId: "fitre-iftar-duasi",
     difficulty: "zor",
     question: "Yoksul olduğu için kendisine fitre verilmiş bir kimse, aynı anda kendisi de başka birine fitre vermek zorunda mıdır?",
-    options: ["Evet, herkes mutlaka vermek zorundadır", "Hayır, fitre temel ihtiyaçları ve borçları dışında nisap miktarı mala sahip olanlara vaciptir", "Evet, aldığının iki katını vermelidir", "Sadece yaşlıysa vermelidir"],
+    options: ["Evet, herkes mutlaka vermek zorundadır", "Hayır, fitre yalnızca temel ihtiyaçları dışında maddi durumu yeterli olanlara verilir", "Evet, aldığının iki katını vermelidir", "Sadece yaşlıysa vermelidir"],
     answerIndex: 1,
-    explanation: "Fitre yalnızca maddi durumu yeterli olan (temel ihtiyaçları dışında nisap miktarı mala sahip) Müslümanlara vaciptir."
+    explanation: "Fitre, yalnızca maddi durumu yeterli olan Müslümanların ihtiyaç sahipleriyle paylaşması için verilen bir yardımlaşma ibadetidir."
   },
   {
     id: "fi-48",
@@ -489,10 +489,10 @@ export default [
     id: "fi-55",
     conceptId: "fitre-iftar-duasi",
     difficulty: "orta",
-    question: "Beş kişilik ve nisap miktarı mala sahip olan bir aile, her bir kişi için fitre miktarı 200 TL olarak belirlendiğinde Ramazan'da toplam en az ne kadar fitre verir?",
-    options: ["1000 TL", "200 TL", "400 TL", "600 TL"],
+    question: "Beş kişilik ve maddi durumu yeterli olan bir ailede, Ramazan ayında fitre kimler için verilir?",
+    options: ["Ailedeki beş bireyin her biri için ayrı ayrı", "Yalnızca aile büyüğü olan bir kişi için", "Yalnızca okula giden çocuklar için", "Yalnızca Ramazan’da hasta olanlar için"],
     answerIndex: 0,
-    explanation: "Fitre ailedeki her bir fert için verilir. 5 kişi × 200 TL = 1000 TL asgari fitre hesaplanır."
+    explanation: "Fitre ailedeki her bir fert için ayrı ayrı verilir; amaç ihtiyaç sahiplerinin de bayram sevincine ortak olmasıdır."
   },
   {
     id: "fi-56",
