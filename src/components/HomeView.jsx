@@ -13,7 +13,8 @@ import {
   Target,
   X
 } from 'lucide-react';
-import { UNITS } from '../data/concepts.js';
+import { CONCEPTS, UNITS } from '../data/concepts.js';
+import { ALL_QUESTIONS } from '../data/questionBank.js';
 import { SCENARIO_SUBJECTS } from '../data/subjectsRegistry.js';
 import SubjectConceptsPanel from './SubjectConceptsPanel.jsx';
 
@@ -526,6 +527,12 @@ export default function HomeView({
               ? totalQuestions
               : activeSubject.mcqQuestions?.length || 0
           }
+          mcqQuestions={
+            activeSubject.id === 'dkab'
+              ? ALL_QUESTIONS
+              : activeSubject.mcqQuestions || []
+          }
+          dkabConcepts={activeSubject.id === 'dkab' ? CONCEPTS : null}
         />
       )}
     </div>
